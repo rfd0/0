@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Assemble master.m3u from manifest
         shell: bash
@@ -26,7 +28,7 @@ jobs:
           {
             echo '#EXTM3U'
             while IFS= read -r name || [ -n "$name" ]; do
-              name="${name%$'\r'}"
+              name=\
               [ -z "$name" ] && continue
               f="playlists/parts/$name"
               if [ ! -f "$f" ]; then
@@ -39,22 +41,72 @@ jobs:
           } | awk 'NF || prev { print } { prev = NF }' > "$tmp"
           mv "$tmp" playlists/master.m3u
 
-      - name: Commit updated master.m3u
+      - name: Commit updated master.m3u and sync 0:0.m3u
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # 1. Update playlists/master.m3u on main
           git add playlists/master.m3u
-          if git diff --cached --quiet; then
-            echo "No changes to master.m3u"
-            exit 0
-          fi
-          git commit -m "chore: rebuild master.m3u [skip ci]"
-          for i in 1 2 3; do
-            if git push origin HEAD:main; then
-              exit 0
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: rebuild master.m3u [skip ci]"
+            pushed=0
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "Push to main rejected, rebasing (attempt $i)..."
+              git pull --rebase origin main
+            done
+            if [ "$pushed" -ne 1 ]; then
+              git push origin HEAD:main
             fi
-            echo "Push rejected, rebasing (attempt $i)..."
-            git pull --rebase origin main
-          done
-          git push origin HEAD:main
-          
+          else
+            echo "No changes to playlists/master.m3u on main"
+          fi
+
+          # 2. Sync playlists/master.m3u -> 0.m3u on branch 0
+          git fetch origin 0 || true
+          WORKTREE_DIR="/tmp/branch0-wt"
+          rm -rf "$WORKTREE_DIR"
+          git worktree prune
+
+          if git show-ref --verify --quiet refs/remotes/origin/0; then
+            git worktree add -B _sync0 "$WORKTREE_DIR" origin/0
+          else
+            git worktree add --orphan -b _sync0 "$WORKTREE_DIR"
+          fi
+
+          cp playlists/master.m3u "$WORKTREE_DIR/0.m3u"
+          (
+            cd "$WORKTREE_DIR"
+            git add 0.m3u
+            if git diff --cached --quiet; then
+              echo "0:0.m3u already up to date"
+            else
+              git commit -m "chore: sync 0.m3u from playlists/master.m3u [skip ci]"
+              synced=0
+              for i in 1 2 3; do
+                if git push origin "HEAD:refs/heads/0"; then
+                  synced=1
+                  break
+                fi
+                echo "Push to branch 0 rejected, rebasing (attempt $i)..."
+                git fetch origin 0
+                git rebase origin/0 || {
+                  git rebase --abort || true
+                  git reset --soft origin/0
+                  cp "$OLDPWD/playlists/master.m3u" 0.m3u
+                  git add 0.m3u
+                  git commit --amend -m "chore: sync 0.m3u from playlists/master.m3u [skip ci]" || true
+                }
+              done
+              if [ "$synced" -ne 1 ]; then
+                git push origin "HEAD:refs/heads/0"
+              fi
+            fi
+          )
+          git worktree remove --force "$WORKTREE_DIR" || rm -rf "$WORKTREE_DIR"
