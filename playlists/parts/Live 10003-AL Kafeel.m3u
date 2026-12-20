@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://alkafeel.tv/build/assets/logo.3047c6c4.png" group-title="Live 10003-AL Kafeel",AL Kafeel
+https://stream.alkafeel.net/live/alkafeel/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://alkafeel.tv/build/assets/logo.3047c6c4.png" group-title="Live 10003-AL Kafeel",AL Kafeel 1
+https://stream.alkafeel.net/live/alkafeel/rAa5PGot3/manifest.m3u8

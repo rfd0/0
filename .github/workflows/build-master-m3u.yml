@@ -1,0 +1,52 @@
+name: Build master M3U
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'playlists/parts/**'
+      - 'playlists/manifest.txt'
+      - '.github/workflows/build-master-m3u.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble master.m3u from manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp)"
+          {
+            echo '#EXTM3U'
+            while IFS= read -r name || [ -n "$name" ]; do
+              name="${name%$'\r'}"
+              [ -z "$name" ] && continue
+              f="playlists/parts/$name"
+              if [ ! -f "$f" ]; then
+                echo "Missing file from manifest: $f" >&2
+                exit 1
+              fi
+              awk 'NR==1 && /^#EXTM3U[[:space:]]*$/ { next } { print }' "$f"
+              echo ""
+            done < playlists/manifest.txt
+          } | awk 'NF || prev { print } { prev = NF }' > "$tmp"
+          mv "$tmp" playlists/master.m3u
+
+      - name: Commit updated master.m3u
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlists/master.m3u
+          if git diff --cached --quiet; then
+            echo "No changes to master.m3u"
+            exit 0
+          fi
+          git commit -m "chore: rebuild master.m3u [skip ci]"
+          git push

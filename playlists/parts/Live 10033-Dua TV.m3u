@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://alhujja.tv/wp-content/uploads/2026/03/cropped-photo_2026-03-04_15-08-18.jpg" group-title="Live 10033-Dua TV",Dua Channel 1
+https://amsterdam.zeuscdn724.com/H9/index.m3u8
+#EXTINF:-1  tvg-logo="https://alhujja.tv/wp-content/uploads/2026/03/cropped-photo_2026-03-04_15-08-18.jpg" group-title="Live 10033-Dua TV",Dua Channel 2
+https://amsterdam.zeuscdn724.com/H9/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://alhujja.tv/wp-content/uploads/2026/03/cropped-photo_2026-03-04_15-08-18.jpg" group-title="Live 10033-Dua TV",Dua Channel 3
+https://amsterdam.zeuscdn724.com/H9/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://alhujja.tv/wp-content/uploads/2026/03/cropped-photo_2026-03-04_15-08-18.jpg" group-title="Live 10033-Dua TV",Dua Channel 4
+https://amsterdam.zeuscdn724.com/H9/tracks-v4a1/mono.ts.m3u8

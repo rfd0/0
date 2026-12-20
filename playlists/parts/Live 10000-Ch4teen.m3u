@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen 1
+https://ch14.tv/live/ch4teen1/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen Quran
+https://ch14.tv/live/ch4teenquran/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen AlKafil AlAbbasia
+https://ch14.tv/live/abbassia/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Clips
+https://ch14.tv/live/ch4teenclip/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Documentary
+https://ch14.tv/live/ch4teendoc/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Kids
+https://ch14.tv/live/ch4teenkids/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 1
+https://ch14.tv/live/ch4teenlive1/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 2
+https://ch14.tv/live/ch4teenlive2/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 3
+https://ch14.tv/live/ch4teenlive3/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 4
+https://ch14.tv/live/ch4teenlive4/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 5
+https://ch14.tv/live/ch4teenlive5/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 6
+https://ch14.tv/live/ch4teenlive6/playlist.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://play-lh.googleusercontent.com/tzr6B3xjOC64qwFtZ3aukl2xN4GdU_oZsgi0W7b_VH8zrskGOuDxJxT-cOCRQnfS44o" group-title="Live 10040-Al Mosawi",الموسوي
+https://s1.almoosawi.co/redirect/live/_definst_/smil:abr.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://play-lh.googleusercontent.com/tzr6B3xjOC64qwFtZ3aukl2xN4GdU_oZsgi0W7b_VH8zrskGOuDxJxT-cOCRQnfS44o" group-title="Live 10040-Al Mosawi",الموسوي 1
+https://s1.almoosawi.co/live/_definst_/smil:abr.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://play-lh.googleusercontent.com/tzr6B3xjOC64qwFtZ3aukl2xN4GdU_oZsgi0W7b_VH8zrskGOuDxJxT-cOCRQnfS44o" group-title="Live 10040-Al Mosawi",الموسوي 2
+https://s1.almoosawi.co/live/_definst_/smil:abr.smil/chunklist_w1127631930_b2500000.m3u8

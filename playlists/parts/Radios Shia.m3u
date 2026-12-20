@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/hpcgjgfyfjnv.jpg" group-title="Radios Shia",AL Jawadain Radio
+https://live.aljawadain.org/live/radioaljawadain/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlqkInLf5YH_bVxCzl-cOV8G1j4QXBIOkIdY5vgfriw&s=10" group-title="Radios Shia",AL Kafeel Radio
+https://stream.alkafeel.net/live/radio/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://media.alnour.com.lb/uploads/logo-web.png" group-title="Radios Shia",al Siraj radio
+https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Radios Shia",Karbala Radio
+https://www.imamhussain-fm.com/radio/stream
+#EXTINF:-1  tvg-logo="https://media.alnour.com.lb/uploads/logo-web.png" group-title="Radios Shia",Al Nour radio
+https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1
+#EXTINF:-1  tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/hpcgjgfyfjnv.jpg" group-title="Radios Shia",AL Jawadain Radio
+https://live.aljawadain.org/live/radioaljawadain/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlqkInLf5YH_bVxCzl-cOV8G1j4QXBIOkIdY5vgfriw&s=10" group-title="Radios Shia",AL Kafeel Radio
+https://stream.alkafeel.net/live/radio/playlist.m3u8

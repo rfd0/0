@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://s.cafebazaar.ir/images/icons/arabic.radio-c38b4c3d-b8b7-4932-ab8a-64c1f6c5613a_512x512.png" group-title="Live 10058-AL MAYADEEN",|LB| AL MAYADEEN TV SD
+http://149.62.183.134:9981/play/a008
+#EXTINF:-1  tvg-logo="https://s.cafebazaar.ir/images/icons/arabic.radio-c38b4c3d-b8b7-4932-ab8a-64c1f6c5613a_512x512.png" group-title="Live 10058-AL MAYADEEN",Al Mayadeen Tv (Lebanon)
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8

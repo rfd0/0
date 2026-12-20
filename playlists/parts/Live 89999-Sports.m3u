@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|AE| SPORTS FIRST HD
+http://149.62.183.134:9981/play/a037
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|CA| WORLD FISHING NETWORK HD
+http://149.62.183.134:9981/play/a036
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| NILE SPORT SD
+http://149.62.183.138:9981/play/a091
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT HD
+http://149.62.183.138:9981/play/a0aj
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT MAX HD
+http://149.62.183.138:9981/play/a0ak
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT MAX SD
+http://149.62.183.138:9981/play/a0b0
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT PLUS HD
+http://149.62.183.138:9981/play/a0al
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT PLUS SD
+http://149.62.183.138:9981/play/a0b1
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|EG| ON SPORT SD
+http://149.62.183.138:9981/play/a0az
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|LY| LIBYA SPORT 1 HD
+http://149.62.183.138:9981/play/a087
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|QA| ALKASS FOUR HD
+http://149.62.183.138:9981/play/a09t
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|QA| ALKASS ONE HD
+http://149.62.183.138:9981/play/a09q
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|QA| ALKASS THREE HD
+http://149.62.183.138:9981/play/a09s
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|QA| ALKASS TWO HD
+http://149.62.183.138:9981/play/a09r
