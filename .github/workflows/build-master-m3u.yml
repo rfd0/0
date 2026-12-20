@@ -49,5 +49,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore: rebuild master.m3u [skip ci]"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
           
