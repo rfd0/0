@@ -1,0 +1,461 @@
+#EXTM3U
+#EXTINF:0,77.137.40.221://8000/playlist.m3u8
+#EXTVLCOPT:network-caching=1000
+77.137.40.221:8000/playlist.m3u8
+#EXTINF:0,playlist.m3u8
+#EXTVLCOPT:network-caching=1000
+http://77.137.40.221:8000/playlist.m3u8
+#EXTM3U
+#EXTINF:11,1 IRAQ Drama
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01m/index.m3u88
+#EXTINF:0,2M TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a064/index.m3u88
+#EXTINF:0,A3 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03f/index.m3u88
+#EXTINF:0,AD Nat Geo HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00s/index.m3u88
+#EXTINF:0,AD Sport 1 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00p/index.m3u88
+#EXTINF:0,AD Sport 2 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00q/index.m3u88
+#EXTINF:0,AGHAPY TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01f/index.m3u88
+#EXTINF:0,AJMAN HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03h/index.m3u88
+#EXTINF:0,AL AHAD HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04i/index.m3u88
+#EXTINF:0,AL ASRAR TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01e/index.m3u88
+#EXTINF:0,AL AYAM HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04f/index.m3u88
+#EXTINF:0,AL MALAKOOT SAT-THE KINGDOM SAT
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a017/index.m3u88
+#EXTINF:0,AL MAYADEEN TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05j/index.m3u88
+#EXTINF:0,AL RAHMA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03w/index.m3u88
+#EXTINF:0,AL RASHEED TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05a/index.m3u88
+#EXTINF:0,AL SHARQIYA HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a057/index.m3u88
+#EXTINF:0,AL SHARQIYA NEWS HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04d/index.m3u88
+#EXTINF:0,AL SIRAT TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02h/index.m3u88
+#EXTINF:0,AL SUMARIA HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05b/index.m3u88
+#EXTINF:0,AL-MUSTAKILA 
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05x/index.m3u88
+#EXTINF:0,AL24 News
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04r/index.m3u88
+#EXTINF:0,ALIMAN TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05q/index.m3u88
+#EXTINF:0,ALKOFIYA HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03u/index.m3u88
+#EXTINF:0,ALNOJABA TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04c/index.m3u88
+#EXTINF:0,ALRabiaa Sport
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04h/index.m3u88
+#EXTINF:0,ALSALAM
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a041/index.m3u88
+#EXTINF:0,ALWAQIE TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a019/index.m3u88
+#EXTINF:0,Abu Dhabi TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00m/index.m3u88
+#EXTINF:0,Aden Almustakilla
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a060/index.m3u88
+#EXTINF:0,Al Aoula Inter
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a06a/index.m3u88
+#EXTINF:0,Al Aoula Inter HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a063/index.m3u88
+#EXTINF:0,Al Arabiya
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a025/index.m3u88
+#EXTINF:0,Al Basira
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01i/index.m3u88
+#EXTINF:0,Al Emarat TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00n/index.m3u88
+#EXTINF:0,Al Ghadeer
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04b/index.m3u88
+#EXTINF:0,Al Hadath
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a024/index.m3u88
+#EXTINF:0,Al Hayat
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05m/index.m3u88
+#EXTINF:0,Al Insen TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a032/index.m3u88
+#EXTINF:0,Al JANOUBIA TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a030/index.m3u88
+#EXTINF:0,Al Karma Family
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01p/index.m3u88
+#EXTINF:0,Al Maghribia
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a067/index.m3u88
+#EXTINF:0,Al Mughtarib
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01j/index.m3u88
+#EXTINF:0,Al Noor
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a016/index.m3u88
+#EXTINF:0,Al Rabiaa TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04g/index.m3u88
+#EXTINF:0,Al-Awhad TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01b/index.m3u88
+#EXTINF:0,Alkarma Discipleship
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05i/index.m3u88
+#EXTINF:0,Almagd TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01o/index.m3u88
+#EXTINF:0,Almahriah HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02k/index.m3u88
+#EXTINF:11,Alnajaf Alashraf tv
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00y/index.m3u88
+#EXTINF:0,Alsay3da
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01y/index.m3u88
+#EXTINF:0,Angel TV Arabia
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02l/index.m3u88
+#EXTINF:0,Arryadia
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a065/index.m3u88
+#EXTINF:0,Asil TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00u/index.m3u88
+#EXTINF:0,Assadissa
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a068/index.m3u88
+#EXTINF:0,Athaqafia
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a066/index.m3u88
+#EXTINF:0,Attessia TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02w/index.m3u88
+#EXTINF:0,B4U AFLAM
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a051/index.m3u88
+#EXTINF:0,Bahia TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04l/index.m3u88
+#EXTINF:0,CHADA TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05e/index.m3u88
+#EXTINF:0,CN ARABIA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a056/index.m3u88
+#EXTINF:0,CTV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01r/index.m3u88
+#EXTINF:0,Canal Algerie HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a038/index.m3u88
+#EXTINF:0,Carthage+
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a031/index.m3u88
+#EXTINF:0,Dijlah TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03i/index.m3u88
+#EXTINF:0,EL BILAD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04s/index.m3u88
+#EXTINF:0,EL HAYAT TV ALGERIE
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04n/index.m3u88
+#EXTINF:0,EL HEDDAF TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04o/index.m3u88
+#EXTINF:0,EL MAHROUSA TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a040/index.m3u88
+#EXTINF:0,ELMOLED
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a046/index.m3u88
+#EXTINF:0,ERISAT
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02m/index.m3u88
+#EXTINF:0,Echorouk NEWS
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04j/index.m3u88
+#EXTINF:0,Echorouk TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04k/index.m3u88
+#EXTINF:0,El Barlamaniya
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03e/index.m3u88
+#EXTINF:0,El Djazair N1
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04q/index.m3u88
+#EXTINF:0,Elhiwar Ettounsi
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02u/index.m3u88
+#EXTINF:0,Elwatania Algerie
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04m/index.m3u88
+#EXTINF:0,Ennahar TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04v/index.m3u88
+#EXTINF:0,GSN7 TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01t/index.m3u88
+#EXTINF:0,HANNIBAL TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a033/index.m3u88
+#EXTINF:0,INEWS TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03p/index.m3u88
+#EXTINF:0,IRAQ 24 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05c/index.m3u88
+#EXTINF:0,Jawhara FM-TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a034/index.m3u88
+#EXTINF:0,KARBALA TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03o/index.m3u88
+#EXTINF:0,KTO
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02r/index.m3u88
+#EXTINF:0,Karameesh TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05v/index.m3u88
+#EXTINF:0,LTV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a053/index.m3u88
+#EXTINF:0,Laayoune TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a06b/index.m3u88
+#EXTINF:0,Libya Al Ahrar HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01k/index.m3u88
+#EXTINF:0,Libya Al Naga
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a010/index.m3u88
+#EXTINF:0,M24 MAROC
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05z/index.m3u88
+#EXTINF:0,MBC 2
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02a/index.m3u88
+#EXTINF:0,MBC 3
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a028/index.m3u88
+#EXTINF:0,MBC 4
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a027/index.m3u88
+#EXTINF:0,MBC 5
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a026/index.m3u88
+#EXTINF:0,MBC Action
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a029/index.m3u88
+#EXTINF:0,MBC Bollywood
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02c/index.m3u88
+#EXTINF:0,MBC Drama
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02d/index.m3u88
+#EXTINF:0,MBC MAX
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02b/index.m3u88
+#EXTINF:0,MESat
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02s/index.m3u88
+#EXTINF:0,MTA3
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05p/index.m3u88
+#EXTINF:0,Majd Kids TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00o/index.m3u88
+#EXTINF:0,Mawal
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a043/index.m3u88
+#EXTINF:0,Mawda TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01w/index.m3u88
+#EXTINF:0,Mosar3a 1
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a020/index.m3u88
+#EXTINF:0,Nessma Ejdida
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a036/index.m3u88
+#EXTINF:0,NourSat
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01z/index.m3u88
+#EXTINF:0,Noursat Alchabab
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01s/index.m3u88
+#EXTINF:0,Palestine
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a012/index.m3u88
+#EXTINF:0,Palestine Today
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a044/index.m3u88
+#EXTINF:0,R Tunisie Nationale
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a035/index.m3u88
+#EXTINF:0,RUDAW TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04e/index.m3u88
+#EXTINF:0,SBN Global
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05o/index.m3u88
+#EXTINF:0,SMTV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02f/index.m3u88
+#EXTINF:0,SUHAIL TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02o/index.m3u88
+#EXTINF:0,SYRIA TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03k/index.m3u88
+#EXTINF:0,Salam TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04p/index.m3u88
+#EXTINF:0,Samira TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a04u/index.m3u88
+#EXTINF:0,Saout alaqila
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a011/index.m3u88
+#EXTINF:0,Sawt Alitra
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02n/index.m3u88
+#EXTINF:0,TAHA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02p/index.m3u88
+#EXTINF:0,TCHAD TV HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02g/index.m3u88
+#EXTINF:0,TOP Zaman
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01h/index.m3u88
+#EXTINF:0,TRT Arabi
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05u/index.m3u88
+#EXTINF:0,TRT Arabi HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03v/index.m3u88
+#EXTINF:0,TRT KURDI
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03x/index.m3u88
+#EXTINF:0,TUNISNA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02v/index.m3u88
+#EXTINF:0,TV 4 
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a039/index.m3u88
+#EXTINF:0,TV 5 
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03a/index.m3u88
+#EXTINF:0,TV 6 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03b/index.m3u88
+#EXTINF:0,TV7 ELMAARIFA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03c/index.m3u88
+#EXTINF:0,TV8 EDHAKIRA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03d/index.m3u88
+#EXTINF:0,Tamazight
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a069/index.m3u88
+#EXTINF:0,Telvza TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02z/index.m3u88
+#EXTINF:0,The Way
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01x/index.m3u88
+#EXTINF:0,Top Drama
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01g/index.m3u88
+#EXTINF:0,Toyor Aljanah
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03n/index.m3u88
+#EXTINF:0,Tunisia NAT 1
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02t/index.m3u88
+#EXTINF:0,Tunisia NAT 2
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02y/index.m3u88
+#EXTINF:0,Tunisia Nat1 HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03y/index.m3u88
+#EXTINF:0,UTV Iraq
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00w/index.m3u88
+#EXTINF:0,WAAR HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00v/index.m3u88
+#EXTINF:0,Wanasah
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a02e/index.m3u88
+#EXTINF:0,Wanasat Baby
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05y/index.m3u88
+#EXTINF:0,YAS Sports HD
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a00r/index.m3u88
+#EXTINF:0,YEMEN SHABAB
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05h/index.m3u88
+#EXTINF:0,YEMEN SHABAB
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a03l/index.m3u88
+#EXTINF:0,ZAD TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a054/index.m3u88
+#EXTINF:0,ZAROK TV
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a018/index.m3u88
+#EXTINF:0,ZAYTOONA
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a05w/index.m3u88
+#EXTINF:0,ZEE ALWAN
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a050/index.m3u88
+#EXTINF:0,mahaba tv
+#EXTVLCOPT:network-caching=1000
+http://149.100.11.252:8000/play/a01q/index.m3u88

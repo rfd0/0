@@ -1,0 +1,58 @@
+m3u playlist with auto next
+
+1- IPTV Smarters Pro
+
+2- SS IPTV (Simple Smart IPTV)
+
+3- OTTPlayer 
+
+4 - MSX
+Because Media Station X (MSX) functions as a flexible "white-label" launcher, it can run a wide variety of unofficial cloud-based widgets, media aggregators, and tools on your Samsung TV.
+By changing the Start Parameter inside MSX, you can switch between several specialized applications:
+
+1. Dedicated IPTV & Stream Players
+
+Beyond the standard widget.ottplayer.tv setup, you can load other optimized IPTV widgets:
+• ott-play.com (or regional variants like foks.tv): A highly customized, open-source IPTV player layout mimicking premium satellite boxes.
+• vplay.one: A multi-source streaming hub built to organize massive IPTV lists and external network files.
+
+2. Multi-App Store Launchers
+
+Instead of loading a single app, you can use launcher portals that transform MSX into an alternative app marketplace containing dozens of widgets:
+• msx.info.su or msxupfxml.com: Popular community portals. Setting this as your start parameter replaces your home screen with a dashboard containing interactive web apps, radio stations, weather widgets, and custom media links.
+• lnka.ru: A unified dashboard commonly used to cross-launch media tools without having to constantly clear and retype your start parameters.
+
+3. Personal Cloud Storage Media Centers
+
+If you want to view your own home movies, family photos, or listen to music without an IPTV playlist, there are tools built to fetch personal cloud data:
+• Cloud Drives: Several launcher bundles feature safe API connection widgets for Google Drive, OneDrive, and Dropbox.
+• How it works: You log in on your computer, authorize the app, and you can browse your cloud folders straight from your Samsung TV screen to play back MP4 files natively.
+
+4. Custom Local Server Builders
+
+• Personal Media Station: If you have coding knowledge, you can use the official developer platform (msx.benzac.de) to host your own local server index file. You point MSX to your computer's local IP address, creating a personalized home theater screen showing your custom movie wall.
+
+When you expand beyond the basic OTTPlayer portal, you can input alternative Start Parameters inside Media Station X (MSX) to completely change the layout. Some parameters load entire Alternative App Marketplaces packed with free widgets.
+
+1. The Multi-App Portal Launchers
+
+Instead of loading a single app, typing these addresses turns MSX into a custom dashboard with dozens of pre-configured video and media widgets:
+• msx.info.su (Most Popular Hub): Replaces your screen with a huge dashboard of streaming platforms, media organizers, regional IPTV utilities, and weather apps.
+• launcher.nmtv.pw (Alternative App Store): A very stable aggregator hub that lets you browse and click to launch a massive catalog of independent streaming tools.
+• msxupfxml.com (Widget Library): An alternative direct-indexing launcher that instantly displays a selection of localized media centers, online radios, and web-app launchers.
+
+2. Advanced Independent Media Player Widgets
+
+If you want to try alternative media player frameworks to see which player controls or continuous-playback mechanisms you prefer, use these dedicated setups:
+• bartche.github.io (Stremio Web Integration): An open-source, community-built parameter that directly embeds the Stremio Web interface straight into your Samsung TV through MSX—allowing you to connect your cloud catalog smoothly.
+• ott-play.com (Advanced Engine): A highly customized streaming engine engineered with specialized interface layers designed to mimic high-end hardware media players.
+
+3. How to Clear and Switch Parameters
+
+Because MSX can only run one Start Parameter at a time, you have to reset your current app whenever you want to test a new portal:
+1. Open Media Station X on your TV.
+2. Go to Settings in the top or side menu.
+3. Scroll down and click Reset (or Clear Start Parameter) and confirm.
+4. Click Setup, click Continue, and type in the new URL code from the list above.
+Would you like to try the msx.info.su store layout to browse through multiple apps visually, or do you need help setting up the Stremio Web portal on your TV?
+

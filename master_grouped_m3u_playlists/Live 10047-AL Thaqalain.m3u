@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSyN82JQG23lY1w7ZzDK-roGNElrFSPjqIlTYXLtg=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10047-AL Thaqalain",AL Thaqalain
+https://live.thaqalayn.tv/hls/thaqalayn/index.m3u8
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSyN82JQG23lY1w7ZzDK-roGNElrFSPjqIlTYXLtg=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10047-AL Thaqalain",AL Thaqalain 2
+https://live.thaqalayn.tv/hls/thaqalayn/1_2/index.m3u8?tkn=1502179988
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSyN82JQG23lY1w7ZzDK-roGNElrFSPjqIlTYXLtg=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10047-AL Thaqalain",Althaqalayn TV
+https://live.thaqalayn.tv/hls/thaqalayn/1_2/index.m3u8?tkn=2248111751

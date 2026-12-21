@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha 1
+https://tv.razavi.ir/hls/rozeh.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg,11007-AL Ridha" group-title="Live 10007-AL Ridha",imam Al Ridha 2
+https://newlive.nasimrezvan.com/hls/Haramrazavi/720p/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha live
+https://newlive.nasimrezvan.com/hls/Goharshad-Sahn/720p/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",Imam Al Ridha live 1
+https://newlive.nasimrezvan.com/hls/Haramrazavi/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",Imam Al Ridha live 3
+https://newlive.nasimrezvan.com/hls/Enghelab-Sahn/720p/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",Imam Al Ridha live 4
+https://newlive.nasimrezvan.com/hls/Azadi-Sahn/720p/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 2
+https://tv.razavi.ir/hls/enghelab.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 3
+https://tv.razavi.ir/hls/jomhori.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 4
+https://tv.razavi.ir/hls/azadi.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 5
+https://tv.razavi.ir/hls/goharshad.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 6
+https://tv.razavi.ir/hls/jame.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/RezaShrine.jpg/960px-RezaShrine.jpg" group-title="Live 10007-AL Ridha",imam Al Ridha Shrine 7
+https://tv.razavi.ir/hls/gonbad.m3u8

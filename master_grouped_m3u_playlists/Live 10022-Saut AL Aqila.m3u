@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",Saut Alaqila
+https://nl2.livekadeh.com/hls2/saoutalaqila.m3u8
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",صوت العقيلة
+https://nl.livekadeh.com/hls2/saoutalaqila.m3u8

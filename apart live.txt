@@ -1,0 +1,24 @@
+https://live.cdn.asset.aparat.com/18fe6da938168779274da0bf9dbeb0c8/livehls/karbala_tvfarsi_ltjnoi1_240p/index.m3u8
+https://live.cdn.asset.aparat.com/18fe6da938168779274da0bf9dbeb0c8/livehls/karbala_tvfarsi_ltjnoi1_720p/index.m3u8
+https://live.cdn.asset.aparat.com/18fe6da938168779274da0bf9dbeb0c8/livehls/karbala_tvfarsi_ltjnoi1_360p/index.m3u8
+https://live.cdn.asset.aparat.com/18fe6da938168779274da0bf9dbeb0c8/livehls/karbala_tvfarsi_ltjnoi1.m3u8
+
+https://live.cdn.asset.aparat.com/18fe6da938168779274da0bf9dbeb0c8/livehls/karbala_tvfarsi_ltjnoi1_480p/index.m3u8
+live zayarats
+https://live.cdn.asset.aparat.com/bdba27742fa7a629687f401f648111bc/livehls/ziyaaratonlin_smm54ys.m3u8
+https://live.cdn.asset.aparat.com/bdba27742fa7a629687f401f648111bc/livehls/ziyaaratonlin_smm54ys_720p/index.m3u8
+Jamkaran Holy Mosque
+https://live.cdn.asset.aparat.com/3d5b69eb4f21a46011940dd361167f55/livehls/jamkaran_ir_pwie78h.m3u8
+https://live.cdn.asset.aparat.com/3d5b69eb4f21a46011940dd361167f55/livehls/jamkaran_ir_pwie78h_720p/index.m3u8
+Holy Shrine of Imam Reza (AS)
+https://live.cdn.asset.aparat.com/d8000d4b4eecc1f415754b4a0eee0096/livehls/razavitv_moy8ajd.m3u8
+https://live.cdn.asset.aparat.com/d8000d4b4eecc1f415754b4a0eee0096/livehls/razavitv_moy8ajd_240p/index.m3u8
+https://live.cdn.asset.aparat.com/d8000d4b4eecc1f415754b4a0eee0096/livehls/razavitv_moy8ajd_720p/index.m3u8
+https://live.cdn.asset.aparat.com/d8000d4b4eecc1f415754b4a0eee0096/livehls/razavitv_moy8ajd_360p/index.m3u8
+https://live.cdn.asset.aparat.com/d8000d4b4eecc1f415754b4a0eee0096/livehls/razavitv_moy8ajd_480p/index.m3u8
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28.m3u8
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28_240p/index.m3u8
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28_720p/index.m3u8
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28_720p/1790702867400.ts
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28_240p/1790702869400.ts
+https://live.cdn.asset.aparat.com/73ddb787b8d0b1231eb2c4286445396e/livehls/bab.alreza_ykd6w28_720p/1790702873400.ts

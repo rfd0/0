@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.imgur.com/nFz5rhQ.jpg" group-title="Live 10055-AL Sirat",الصراط 1
+https://svs.itworkscdn.net/assiratvlive/assirat/chunks.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/nFz5rhQ.jpg" group-title="Live 10055-AL Sirat",الصراط 2
+https://softverse.b-cdn.net/Assirat/assiratobs/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/nFz5rhQ.jpg" group-title="Live 10055-AL Sirat",الصراط 3
+https://softverse.b-cdn.net/Assirat/assiratobs/chunklist_w1430985190.m3u8

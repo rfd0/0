@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="Live 10048-AL Asil",Asil TV
+https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="Live 10048-AL Asil",Asil TV 2
+https://live.asil.tv/asiltv/tracks-v3a1/mono.m3u8

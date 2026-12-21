@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
+https://alabbassia.com/live/alabbassiasecond/main_stream.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
+https://alabbassia.com/live/alabbassiasecond/index.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait 1
+https://stream.cisk.tech/abbasiye/index.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait 2
+https://stream.cisk.tech/abbasiye/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait 3
+https://stream.cisk.tech/abbasiye/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia live
+https://alabbassia.com/live/alabbassiasecond/index.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia live 1
+https://alabbassia.com/live/alabbassiasecond/main_stream.m3u8

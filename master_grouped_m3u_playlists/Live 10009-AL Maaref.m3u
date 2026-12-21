@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 1
+https://amsterdam.zeuscdn724.com/CH-AL-MA/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 2
+https://672a3a5c8e335.streamlock.net/AlMaaref/smil:almaareflive.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 3
+https://amsterdam.zeuscdn724.com/CH-AL-MA/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 4
+https://amsterdam.zeuscdn724.com/CH-AL-MA/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 5
+https://amsterdam.zeuscdn724.com/CH-AL-MA/tracks-v4a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref live
+https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref live
+https://media.tekye.net/play/sYggPj476DfV5s8xuc5UR27hUNSRIdkT.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref live 2
+https://newyork.zeuscdn724.com/CH-AL-MA/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref live 3
+https://newyork.zeuscdn724.com/CH-AL-MA/tracks-v4a1/mono.ts.m3u8

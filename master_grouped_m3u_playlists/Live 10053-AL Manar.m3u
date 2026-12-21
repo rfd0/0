@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 1
+https://edge.fastpublish.me/live/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 10
+https://edge.fastpublish.me/live/tracks-v3/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 11
+https://edge.fastpublish.me/live/track-v2a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 2
+https://edge.fastpublish.me/live/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 3
+https://edge.fastpublish.me/live/tracks-a1/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 4
+https://edge.fastpublish.me/live/tracks-a1/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 5
+https://edge.fastpublish.me/live/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 6
+https://edge.fastpublish.me/live/tracks-v1/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 7
+https://edge.fastpublish.me/live/tracks-v2/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 8
+https://edge.fastpublish.me/live/tracks-v2/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 9
+https://edge.fastpublish.me/live/tracks-v3/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",المنار
+https://e2.manar.live:9000/live/tracks-v1a1/mono.m3u8
