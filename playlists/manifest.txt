@@ -187,3 +187,6 @@ Audio Shia Books - faqih vol 5.m3u
 Audio Shia Books - sistani book1 full.m3u
 Audio Shia Books - sistani book2 full.m3u
 Audio Shia Books - sistani book3 full.m3u
+Audio Shia Books - sistani part1.m3u
+Audio Shia Books - sistani part2.m3u
+Audio Shia Books - sistani part3.m3u
