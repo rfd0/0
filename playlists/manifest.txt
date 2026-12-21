@@ -179,14 +179,15 @@ Series YT Shia - كطير ابابيل نرميكم بحجارة من سجيل -
 Series YT Shia - موكب أهل البيت عليهم السلام بالقديح - أفلام شيعية.m3u
 Series YT Shia.m3u
 Series Ziyarats.m3u
+Audio Shia Books - Faqih.m3u
 Audio Shia Books - faqih vol 1.m3u
 Audio Shia Books - faqih vol 2.m3u
 Audio Shia Books - faqih vol 3.m3u
 Audio Shia Books - faqih vol 4.m3u
 Audio Shia Books - faqih vol 5.m3u
-Audio Shia Books - sistani book1 full.m3u
-Audio Shia Books - sistani book2 full.m3u
-Audio Shia Books - sistani book3 full.m3u
-Audio Shia Books - sistani part1.m3u
-Audio Shia Books - sistani part2.m3u
-Audio Shia Books - sistani part3.m3u
+Audio Shia Books - sistani Minhaaj1 full.m3u
+Audio Shia Books - sistani Minhaaj2 full.m3u
+Audio Shia Books - sistani Minhaaj3 full.m3u
+Audio Shia Books - sistani Minhaaj1.m3u
+Audio Shia Books - sistani Minhaaj2.m3u
+Audio Shia Books - sistani Minhaaj3.m3u
