@@ -23,3 +23,30 @@ https://ch14.tv/live/ch4teenlive4/playlist.m3u8
 https://ch14.tv/live/ch4teenlive5/playlist.m3u8
 #EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 6
 https://ch14.tv/live/ch4teenlive6/playlist.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen AlMinberAlHussaini Test
+http://95.179.248.139:8888/test/index.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen 1 DVR
+https://1a-1791.com/live/lvp39gn1/live-hls/u5y0-fv4q/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen Quran DVR
+https://1a-1791.com/live/u7gf26qm/live-hls/58sn-mjy4/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen AlKafil AlAbbasia DVR
+https://1a-1791.com/live/lvp39gn1/live-hls/apeh-0keq/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Clips DVR
+https://1a-1791.com/live/r8wvl35k/live-hls/h6qq-e49b/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Documentary DVR
+https://1a-1791.com/live/k5e12sb4/live-hls/3bha-hw63/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Kids DVR
+https://1a-1791.com/live/v0xi25uh/live-hls/2x1x-f746/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 1 DVR
+https://1a-1791.com/live/r8wvl35k/live-hls/h6qq-e49b/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 2 DVR
+https://1a-1791.com/live/t5qc33px/live-hls/17wy-p9dv/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 3 DVR
+https://1a-1791.com/live/lvp39gn1/live-hls/u5y0-fv4q/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 4 DVR
+https://1a-1791.com/live/lvp39gn1/live-hls/udgb-5ap2/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 5 DVR
+https://1a-1791.com/live/v13wgnv6/live-hls/ucet-tvnz/chunklist_i0_DVR.m3u8
+#EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 6 DVR
+https://1a-1791.com/live/u7gf26qm/live-hls/58sn-mjy4/chunklist_i0_DVR.m3u8
+
