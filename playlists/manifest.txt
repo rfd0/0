@@ -7,6 +7,16 @@ Audio Shia Books - al kafi vol 6.m3u
 Audio Shia Books - al kafi vol 7.m3u
 Audio Shia Books - al kafi vol 8.m3u
 Audio Shia Books - al kafi.m3u
+Audio Shia Books - faqih vol 1.m3u
+Audio Shia Books - faqih vol 2.m3u
+Audio Shia Books - faqih vol 3.m3u
+Audio Shia Books - faqih vol 4.m3u
+Audio Shia Books - faqih vol 5.m3u
+Audio Shia Books - Faqih.m3u
+Audio Shia Books - sistani Minhaaj Full.m3u
+Audio Shia Books - sistani Minhaaj1.m3u
+Audio Shia Books - sistani Minhaaj2.m3u
+Audio Shia Books - sistani Minhaaj3.m3u
 Live 10000-Ch4teen.m3u
 Live 10002-Karbala.m3u
 Live 10003-AL Kafeel.m3u
@@ -179,13 +189,3 @@ Series YT Shia - كطير ابابيل نرميكم بحجارة من سجيل -
 Series YT Shia - موكب أهل البيت عليهم السلام بالقديح - أفلام شيعية.m3u
 Series YT Shia.m3u
 Series Ziyarats.m3u
-Audio Shia Books - Faqih.m3u
-Audio Shia Books - faqih vol 1.m3u
-Audio Shia Books - faqih vol 2.m3u
-Audio Shia Books - faqih vol 3.m3u
-Audio Shia Books - faqih vol 4.m3u
-Audio Shia Books - faqih vol 5.m3u
-Audio Shia Books - sistani Minhaaj1.m3u
-Audio Shia Books - sistani Minhaaj2.m3u
-Audio Shia Books - sistani Minhaaj3.m3u
-Audio Shia Books - sistani Minhaaj Full.m3u
