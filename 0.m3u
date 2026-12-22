@@ -4948,7 +4948,6 @@ https://archive.org/download/audio-shia-books-al-kafi-vol-7/07_al_kafi_vol_7/_pa
 #EXTINF:-1  tvg-logo="https://thaqalayn.com/images/hadith/covers/8-round-sm.webp" group-title="Audio Shia Books - al kafi",Audio Shia Books - al kafi S01E08 The Sufficient Volume 8 Full
 https://archive.org/download/audio-shia-books-al-kafi-vol-8/08_al_kafi_vol_8/_parts/08_volume_8_full.mp4
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen 1
 https://ch14.tv/live/ch4teen1/playlist.m3u8
 #EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Ch4teen 1 DVR
@@ -4994,7 +4993,6 @@ https://1a-1791.com/live/v13wgnv6/live-hls/ucet-tvnz/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 6
 https://ch14.tv/live/ch4teenlive6/playlist.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",KARBALA TV 1
 https://mediaserver.karbalatv.org/karbalatv_farsi/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala farsi
@@ -5013,7 +5011,6 @@ https://stream.alkafeel.net/live/alkafeel/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://alkafeel.tv/build/assets/logo.3047c6c4.png" group-title="Live 10003-AL Kafeel",AL Kafeel 1
 https://stream.alkafeel.net/live/alkafeel/rAa5PGot3/manifest.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://www.aljawadain.org/assets/images/channel/aljawdain-channel-logo.png" group-title="Live 10004-AL Jawadain",AL Jawadain 1
 https://live.aljawadain.org/live/broadcast/playlist.m3u8
 #EXTINF:-1  tvg-id="AlJawadainTV.iq@SD" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="Live 10004-AL Jawadain",Al-Jawadain TV (1080p) [Not 24/7]
@@ -5049,7 +5046,6 @@ https://media.tekye.net/play/sYggPj476DfV5s8xuc5UR27hUNSRIdkT_src/index.m3u8
 #EXTINF:-1  tvg-logo="https://i0.wp.com/www.islamicinsights.com/wp-content/uploads/lady_fatima_masooma.jpg" group-title="Live 10008-Fatima Al Maasoomah",Fatima Al Maasoomah 2
 https://newlive.nasimrezvan.com/hls/Rawzeh-ye-Monavvareh/720p/index.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 1
 https://amsterdam.zeuscdn724.com/CH-AL-MA/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",AL Maaref 2
@@ -5069,7 +5065,6 @@ https://newyork.zeuscdn724.com/CH-AL-MA/tracks-v4a1/mono.ts.m3u8
 #EXTINF:-1  tvg-id="AlMaarefTV.qa@SD" tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Live 10009-AL Maaref",Al Maaref TV (1080p)
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 10010-AL Imam Hussain",Between Haramain live
 https://ak.imamhussein.live/imhtv6live/imhtv6.smil/imhtv6publish/imhtv6_source/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 10010-AL Imam Hussain",Imam Hussain 2
@@ -5097,7 +5092,6 @@ http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1  tvg-id="ImamHusseinTV6.iq@SD" tvg-logo="https://i.imgur.com/lqhU0PY.png" group-title="Live 10010-AL Imam Hussain",Imam Hussein TV 6 (1080p)
 http://live.imamhossaintv.com/live/ih6.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-id="AlAimmaTV.iq@SD" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV (1080p)
 https://alaimma.tv/live/index.m3u8
 #EXTINF:-1  tvg-logo="data:image/png;base64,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" group-title="Live 10016-Al-Aimma",Al-Aimma TV 2
@@ -5110,7 +5104,6 @@ https://nl2.livekadeh.com/hls2/saoutalaqila.m3u8
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",صوت العقيلة
 https://nl.livekadeh.com/hls2/saoutalaqila.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 1
 https://live.mylive.pro/stream/mahdawioun/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 2
@@ -5141,7 +5134,6 @@ https://amsterdam.zeuscdn724.com/H9/tracks-v3a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://alhujja.tv/wp-content/uploads/2026/03/cropped-photo_2026-03-04_15-08-18.jpg" group-title="Live 10033-Dua TV",Dua Channel 4
 https://amsterdam.zeuscdn724.com/H9/tracks-v4a1/mono.ts.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-id="AlWilayah.ir@SD" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Live 10034-Al Wilayah",Al Wilayah (720p)
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 
@@ -5158,7 +5150,6 @@ https://vz-bbddacaf-0dc.b-cdn.net/36b9130b-d80f-4f18-ab3a-8477c86693e1/playlist.
 #EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10037-AL Waai AlKout",Alwaai Shirazi AlKoutTv
 https://ffs.gulfsat.com/AlKoutTV/index.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-id="AlabbassiaTV.iq@HD" tvg-logo="https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",Alabbassia TV (1080p)
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
 #EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
@@ -5179,7 +5170,6 @@ https://s1.almoosawi.co/live/_definst_/smil:abr.smil/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://play-lh.googleusercontent.com/tzr6B3xjOC64qwFtZ3aukl2xN4GdU_oZsgi0W7b_VH8zrskGOuDxJxT-cOCRQnfS44o" group-title="Live 10040-Al Mosawi",الموسوي 2
 https://s1.almoosawi.co/live/_definst_/smil:abr.smil/chunklist_w1127631930_b2500000.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSyN82JQG23lY1w7ZzDK-roGNElrFSPjqIlTYXLtg=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10047-AL Thaqalain",AL Thaqalain
 https://live.thaqalayn.tv/hls/thaqalayn/index.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSyN82JQG23lY1w7ZzDK-roGNElrFSPjqIlTYXLtg=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10047-AL Thaqalain",AL Thaqalain 2
@@ -5245,7 +5235,6 @@ http://149.62.183.134:9981/play/a008
 #EXTINF:-1  tvg-logo="https://s.cafebazaar.ir/images/icons/arabic.radio-c38b4c3d-b8b7-4932-ab8a-64c1f6c5613a_512x512.png" group-title="Live 10058-AL MAYADEEN",Al Mayadeen Tv (Lebanon)
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-logo="https://i.imgur.com/s8PfUQy.png" group-title="Live 11001-Other Shia TVs",BeitolAbbas TV Channel (720p)
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 #EXTINF:-1  tvg-id="HabibTV.ir@SD" tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" group-title="Live 11001-Other Shia TVs",Habib TV (720p)
@@ -5529,7 +5518,6 @@ https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",ZooPark
 http://188.113.190.15/46/video.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL AHAD HD
 http://149.62.183.134:9981/play/a01h
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL ETEJAH TV HD
@@ -5657,7 +5645,6 @@ https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",القمر
 https://streamer3.premio.link/alqamar/playlist.m3u8
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="data:image/jpeg;base64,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" group-title="Live 79999-Arabic",Makkah TV (576p)
 https://media2.streambrothers.com:1936/8122/8122/chunklist_w1500649238.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| AJMAN HD
@@ -26048,7 +26035,6 @@ https://archive.org/download/audio-shia-books-sistani-part1/D%3A/IA/shiabooks/Si
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj1",Audio Shia Books - sistani Minhaaj1 S01E043 Minhaaj1 ch043 كتاب الطهارة المقصد الثالث غ سل الاستحاضة فصل حدث
 https://archive.org/download/audio-shia-books-sistani-part1/D%3A/IA/shiabooks/Sistani/out_auto_3books/part1/part1_ch043_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%B5%D8%AF_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB_%D8%BA_%D8%B3%D9%84_%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D8%A7%D8%B6%D8%A9_%D9%81%D8%B5%D9%84_%D8%AD%D8%AF%D8%AB_.mp4
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj2",Audio Shia Books - sistani Minhaaj2 S01E001 Minhaaj2 ch001 المؤلفات والتقريرات
 https://archive.org/download/audio-shia-books-sistani-part2/D%3A/IA/shiabooks/Sistani/out_auto_3books/part2/part2_ch001_%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D8%A7%D8%AA.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj2",Audio Shia Books - sistani Minhaaj2 S01E002 Minhaaj2 ch002 الكتب الفتوائية
@@ -26246,7 +26232,6 @@ https://archive.org/download/audio-shia-books-sistani-part2/D%3A/IA/shiabooks/Si
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj2",Audio Shia Books - sistani Minhaaj2 S01E098 Minhaaj2 ch098 كتاب الوقف الباب الثاني في الصدقة
 https://archive.org/download/audio-shia-books-sistani-part2/D%3A/IA/shiabooks/Sistani/out_auto_3books/part2/part2_ch098_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%88%D9%82%D9%81_%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D8%AF%D9%82%D8%A9.mp4
 
-﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj3",Audio Shia Books - sistani Minhaaj3 S01E001 Minhaaj3 ch001 المؤلفات والتقريرات
 https://archive.org/download/audio-shia-books-sistani-part3/D%3A/IA/shiabooks/Sistani/out_auto_3books/part3/part3_ch001_%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D8%A7%D8%AA.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPvezjyT8tcfcfAYakINEdiA2iH59wy2cwA4qMIGlIA&s=10" group-title="Audio Shia Books - sistani Minhaaj3",Audio Shia Books - sistani Minhaaj3 S01E002 Minhaaj3 ch002 الكتب الفتوائية
