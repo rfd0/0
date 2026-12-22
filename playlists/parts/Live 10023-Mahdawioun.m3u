@@ -1,7 +1,9 @@
-#EXTM3U
+﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 1
 https://live.mylive.pro/stream/mahdawioun/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 2
 https://live2.mylive.pro/stream/mahdawioun/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 3
 https://live2.mylive.pro/stream/mahdawioun/chunklist_1_video_UmQiwPs7_llhls.m3u8
+#EXTINF:-1  tvg-id="MahdawiounTV.iq@HD" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" group-title="Live 10023-Mahdawioun",MahdawiounTV (1080p) [Geo-blocked]
+https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8

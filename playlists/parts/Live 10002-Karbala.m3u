@@ -1,13 +1,13 @@
-#EXTM3U
+﻿#EXTM3U
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",KARBALA TV 1
+https://mediaserver.karbalatv.org/karbalatv_farsi/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala farsi
+https://mediaserver.karbalatv.org/karbalatv_farsi/index.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Urdu
+https://mediaserver.karbala-tv.org/karbalatv_urdu/video.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Quran
+https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Doc
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Events
 https://ktvlive.online/stream/hls/ch2.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala farsi
-https://mediaserver.karbalatv.org/karbalatv_farsi/index.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Quran
-https://ktvlive.online/stream/hls/ch1.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",KARBALA TV 1
-https://mediaserver.karbalatv.org/karbalatv_farsi/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Urdu
-https://mediaserver.karbala-tv.org/karbalatv_urdu/video.m3u8

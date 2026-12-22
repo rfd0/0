@@ -1,0 +1,80 @@
+﻿{
+    "updated_at":  "2026-12-22T16:09:33.3727627Z",
+    "source_file":  "D:\\iraqi_and_islamic_live.m3u",
+    "master_file":  "D:\\APKs\\Laptop APKs\\M3U\\master.m3u",
+    "playlists_dir":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts",
+    "sort_order":  "alphabetical_by_group",
+    "total_channels":  52,
+    "groups":  [
+                   {
+                       "group":  "Live 10000-Ch4teen",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10000-Ch4teen.m3u",
+                       "channels":  22
+                   },
+                   {
+                       "group":  "Live 10004-AL Jawadain",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10004-AL Jawadain.m3u",
+                       "channels":  2
+                   },
+                   {
+                       "group":  "Live 10009-AL Maaref",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10009-AL Maaref.m3u",
+                       "channels":  9
+                   },
+                   {
+                       "group":  "Live 10010-AL Imam Hussain",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10010-AL Imam Hussain.m3u",
+                       "channels":  13
+                   },
+                   {
+                       "group":  "Live 10016-Al-Aimma",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10016-Al-Aimma.m3u",
+                       "channels":  3
+                   },
+                   {
+                       "group":  "Live 10023-Mahdawioun",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10023-Mahdawioun.m3u",
+                       "channels":  4
+                   },
+                   {
+                       "group":  "Live 10034-Al Wilayah",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10034-Al Wilayah.m3u",
+                       "channels":  null
+                   },
+                   {
+                       "group":  "Live 10038-AlAbasia AlHussainia Kuwait",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10038-AlAbasia AlHussainia Kuwait.m3u",
+                       "channels":  6
+                   },
+                   {
+                       "group":  "Live 10041-MarjaeyatTV",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10041-MarjaeyatTV.m3u",
+                       "channels":  3
+                   },
+                   {
+                       "group":  "Live 10042-Al ImanTV",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10042-Al ImanTV.m3u",
+                       "channels":  null
+                   },
+                   {
+                       "group":  "Live 10047-AL Thaqalain",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 10047-AL Thaqalain.m3u",
+                       "channels":  4
+                   },
+                   {
+                       "group":  "Live 11001-Other Shia TVs",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 11001-Other Shia TVs.m3u",
+                       "channels":  4
+                   },
+                   {
+                       "group":  "Live 49999-Iraq",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 49999-Iraq.m3u",
+                       "channels":  63
+                   },
+                   {
+                       "group":  "Live 79999-Arabic",
+                       "file":  "D:\\APKs\\Laptop APKs\\M3U\\playlists\\parts\\Live 79999-Arabic.m3u",
+                       "channels":  214
+                   }
+               ]
+}

@@ -1,5 +1,5 @@
-#EXTM3U
+﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://www.aljawadain.org/assets/images/channel/aljawdain-channel-logo.png" group-title="Live 10004-AL Jawadain",AL Jawadain 1
 https://live.aljawadain.org/live/broadcast/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://www.aljawadain.org/assets/images/channel/aljawdain-channel-logo.png" group-title="Live 10004-AL Jawadain",AL Jawadain tv
+#EXTINF:-1  tvg-id="AlJawadainTV.iq@SD" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="Live 10004-AL Jawadain",Al-Jawadain TV (1080p) [Not 24/7]
 https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
