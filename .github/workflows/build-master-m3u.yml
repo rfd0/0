@@ -35,7 +35,7 @@ jobs:
                 echo "Missing file from manifest: $f" >&2
                 exit 1
               fi
-              awk 'NR==1 && /^#EXTM3U[[:space:]]*$/ { next } { print }' "$f"
+              sed '1s/^\xEF\xBB\xBF//' "$f" | awk '/^#EXTM3U[[:space:]]*$/ { next } { print }'
               echo ""
             done < playlists/manifest.txt
           } | awk 'NF || prev { print } { prev = NF }' > "$tmp"
