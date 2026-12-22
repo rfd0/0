@@ -37,6 +37,7 @@ Live 10037-AL Waai Al Shirazi AlKout.m3u
 Live 10037-AL Waai AlKout.m3u
 Live 10038-AlAbasia AlHussainia Kuwait.m3u
 Live 10040-Al Mosawi.m3u
+Live 10043-Hadi TV.m3u
 Live 10047-AL Thaqalain.m3u
 Live 10048-AL Asil.m3u
 Live 10053-AL Manar.m3u
