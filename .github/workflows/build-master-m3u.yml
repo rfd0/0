@@ -110,5 +110,6 @@ jobs:
                 git push origin "HEAD:refs/heads/0"
               fi
             fi
+          
           )
           git worktree remove --force "$WORKTREE_DIR" || rm -rf "$WORKTREE_DIR"
