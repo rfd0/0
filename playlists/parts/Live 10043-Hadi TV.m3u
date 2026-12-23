@@ -1,29 +1,127 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Turkish
-https://live.ishiacloud.com/haditv.co.uk/haditv7.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Azeri
-https://live.ishiacloud.com/haditv.co.uk/haditv3.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Farsi
-https://live.ishiacloud.com/haditv.co.uk/haditv4.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV English
-https://live.ishiacloud.com/haditv.co.uk/haditv1.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Urdu
-https://live.ishiacloud.com/haditv.co.uk/haditv1.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Swahili
-https://live.ishiacloud.com/haditv.co.uk/haditv5.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Bahasa
-https://live.ishiacloud.com/haditv.co.uk/haditv2.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Pashto
-https://live.ishiacloud.com/haditv.co.uk/haditv6.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV French
-https://live.ishiacloud.com/haditv.co.uk/haditv8.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Thai
-https://live.ishiacloud.com/haditv.co.uk/haditv2.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Hausa
-https://live.ishiacloud.com/haditv.co.uk/haditv5.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Dari
-https://live.ishiacloud.com/haditv.co.uk/haditv4.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Kurdi
-https://live.ishiacloud.com/haditv.co.uk/haditv4.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV Russia
-https://live.ishiacloud.com/haditv.co.uk/haditv3.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/source/index.m3u8?s=aa7f020cc2f0493b10f66c44
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/360p/index.m3u8?s=aa7f020cc2f0493b10f66c44
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 1 English & Urdu
+https://bucharest.zeuscdn724.com/lb0/H1/480p/index.m3u8?s=aa7f020cc2f0493b10f66c44
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/240p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/240p/index.m3u8?s=8691a4ee42382317217fa147
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/576p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/576p/index.m3u8?s=8691a4ee42382317217fa147
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 2 Bahasa (Indonesia) & Thai
+https://bucharest.zeuscdn724.com/lb0/H2/source/index.m3u8?s=8691a4ee42382317217fa147
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 3 Russia & Azeri
+https://bucharest.zeuscdn724.com/lb0/H3/480p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 4
+https://bucharest.zeuscdn724.com/lb0/H4/480p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfuld
+https://bucharest.zeuscdn724.com/lb0/H5/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 5 French, Hausa & fulfulde
+https://bucharest.zeuscdn724.com/lb0/H5/480p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 6 Farsi, Pashto & Dari
+https://bucharest.zeuscdn724.com/lb0/H6/480p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 7 Turkish & Kurdi
+https://bucharest.zeuscdn724.com/lb0/H7/480p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/240p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/240p/index.m3u8?s=cfa42a7e27d52459008939c3
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/360p/index.m3u8?s=cfa42a7e27d52459008939c3
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 8 Swahili
+https://bucharest.zeuscdn724.com/lb0/H8/source/index.m3u8?s=cfa42a7e27d52459008939c3
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/source/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/source/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/360p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/360p/index.m3u8?s=
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/480p/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
+https://bucharest.zeuscdn724.com/lb0/H9/480p/index.m3u8?s=
