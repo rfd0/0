@@ -6,6 +6,8 @@ on:
     paths:
       - 'playlists/parts/**'
       - 'playlists/manifest.txt'
+      - 'playlists/0.m3u'
+      - 'playlists/manifest.csv'
       - '.github/workflows/build-master-m3u.yml'
   workflow_dispatch:
 
@@ -28,7 +30,7 @@ jobs:
           {
             echo '#EXTM3U'
             while IFS= read -r name || [ -n "$name" ]; do
-              name=\
+              name="${name%$'\r'}"
               [ -z "$name" ] && continue
               f="playlists/parts/$name"
               if [ ! -f "$f" ]; then
