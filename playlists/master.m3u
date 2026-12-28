@@ -9980,6 +9980,8 @@ https://1a-1791.com/live/v13wgnv6/live-hls/ucet-tvnz/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="http://live.multies.net/wp-content/uploads/2021/08/Ch4Teen-TV.jpg" group-title="Live 10000-Ch4teen",Cha4teen Live 6
 https://ch14.tv/live/ch4teenlive6/playlist.m3u8
 
+#EXTINF:-1  tvg-logo="" group-title="Live 10002-Karbala",KARBALA TV HD
+http://149.100.11.252:8000/play/a03o/index.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",KARBALA TV 1
 https://mediaserver.karbalatv.org/karbalatv_farsi/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala farsi
@@ -10081,6 +10083,28 @@ http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Live 10010-AL Imam Hussain",Imam Hussein TV 6 (1080p)
 http://live.imamhossaintv.com/live/ih6.m3u8
 
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+https://najaf-alashraf.alshaaertv.com/live/alnajaf.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+https://najaf-alashraf.alshaaertv.com/live/alnajaf/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+http://149.100.11.252:8000/play/a00y/index.m3u8
+
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshaaer-logo.png" group-title="Live 10012-Al Shaaer tv",Al Shaaer tv
+https://stream2.alshaaertv.com/live/alshaaer.m3u8
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshaaer-logo.png" group-title="Live 10012-Al Shaaer tv",Al Shaaer tv
+https://stream2.alshaaertv.com/live/alshaaer/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/alshoor.m3u8
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/main_stream.m3u8?session=354197af-6887-49da-bbfb-8f41a5ef38bc
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/main_stream.m3u8?session=aa105a28-683b-47f3-818e-82e8ade35570
+
+#EXTINF:-1  tvg-logo="https://aljawad.alshaaertv.com/aljawad-logo.png" group-title="Live 10014-Al Jawad tv",Al Jawad tv
+https://stream.alshaaertv.com/live/aljawad.m3u8
+
 #EXTINF:-1  tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV (1080p)
 https://alaimma.tv/live/index.m3u8
 #EXTINF:-1  tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV 2
@@ -10092,6 +10116,8 @@ https://hugh.cdn.rumble.cloud/live/qt9k24wa/live-hls/upfh-t0il/chunklist_480p_i1
 https://nl2.livekadeh.com/hls2/saoutalaqila.m3u8
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",صوت العقيلة
 https://nl.livekadeh.com/hls2/saoutalaqila.m3u8
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",Saout alaqila
+http://149.100.11.252:8000/play/a011/index.m3u8
 
 #EXTINF:-1  tvg-id="" tvg-logo="https://mahdawioun.tv/header.jpg" group-title="Live 10023-Mahdawioun",Mahdawioun TV 1
 https://live.mylive.pro/stream/mahdawioun/playlist.m3u8
@@ -10283,6 +10309,16 @@ https://bucharest.zeuscdn724.com/lb0/H9/480p/index.m3u8
 #EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.8UOFE525TLMNZYYTJLYlDQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10043-Hadi TV",Hadi TV 9 Arabic
 https://bucharest.zeuscdn724.com/lb0/H9/480p/index.m3u8?s=
 
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_awhad_tv.png" group-title="Live 10044-Al-Awhad TV",Al-Awhad TV
+https://ffs.gulfsat.com/AlAwhad_TV/video.m3u8
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_awhad_tv.png" group-title="Live 10044-Al-Awhad TV",Al-Awhad TV
+http://149.100.11.252:8000/play/a01b/index.m3u8
+
+#EXTINF:-1  tvg-logo="https://anwartv2.com/wp-content/uploads/2021/11/anwartv2-sattelite-tv-logo.png" group-title="Live 10045-Al-Anwar TV2",Al-Anwar Tv 2
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1  tvg-logo="https://anwartv2.com/wp-content/uploads/2021/11/anwartv2-sattelite-tv-logo.png" group-title="Live 10045-Al-Anwar TV2",Al-Anwar Tv 2
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/live.m3u8
+
 #EXTINF:-1  tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Live 10047-AL Thaqalain",AL Thaqalain 1
 https://live.thaqalayn.tv/hls/thaqalayn/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Live 10047-AL Thaqalain",AL Thaqalain 2
@@ -10296,6 +10332,8 @@ http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="Live 10048-AL Asil",Asil TV 2
 https://live.asil.tv/asiltv/tracks-v3a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="Live 10048-AL Asil",Asil TV
+http://149.100.11.252:8000/play/a00u/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Live 10053-AL Manar",Al Manar 1
 https://edge.fastpublish.me/live/index.fmp4.m3u8
@@ -10328,6 +10366,8 @@ https://svs.itworkscdn.net/assiratvlive/assirat/chunks.m3u8
 https://softverse.b-cdn.net/Assirat/assiratobs/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/nFz5rhQ.jpg" group-title="Live 10055-AL Sirat",الصراط 3
 https://softverse.b-cdn.net/Assirat/assiratobs/chunklist_w1430985190.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/nFz5rhQ.jpg" group-title="Live 10055-AL Sirat",AL SIRAT TV
+http://149.100.11.252:8000/play/a02h/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://www.alkawthartv.ir/assets/img/logo.png" group-title="Live 10057-AL Kawther TV",AL Kawther TV
 https://lb-cdn.sepehrtv.ir/securelive3/alkawtharfhd/alkawtharfhd.m3u8?s=6yeXpmIKIDj8BSHZN3STeg&t=1797630290
@@ -10351,6 +10391,8 @@ http://149.62.183.138:9981/play/a09o
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://s.cafebazaar.ir/images/icons/arabic.radio-c38b4c3d-b8b7-4932-ab8a-64c1f6c5613a_512x512.png" group-title="Live 10058-AL MAYADEEN",AL MAYADEEN TV SD
 http://149.62.183.134:9981/play/a008
+#EXTINF:-1  tvg-logo="https://s.cafebazaar.ir/images/icons/arabic.radio-c38b4c3d-b8b7-4932-ab8a-64c1f6c5613a_512x512.png" group-title="Live 10058-AL MAYADEEN",AL MAYADEEN TV
+http://149.100.11.252:8000/play/a05j/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 11001-Other Shia TVs",BeitolAbbas TV Channel (720p)
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
@@ -10684,6 +10726,8 @@ http://188.113.190.15/102/video.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.technettv.com/channel/22030/logo_256_1705062195.jpg" group-title="Live 29999-Documentary",Relax
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8?cur=tva.org.ua&key=3i277
 
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",TAHA
+http://149.100.11.252:8000/play/a02p/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",Zoo Moo (Australia)
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",KidsFlix
@@ -10729,467 +10773,663 @@ http://149.62.183.138:9981/play/a09c
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",|AE| SPACETOON ARABIC SD
 http://149.62.183.138:9981/play/a08g
 
-#EXTINF:-1  tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="Live 49999-Iraq",Iraq Future (480p)
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",UTV (1080p)
-https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL Sharqiya Min Kabla (1080p)
-https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",القمر
-https://streamer3.premio.link/alqamar/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Shams TV (1080p)
-https://stream.shams.tv/hls/stream.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Alabbassia TV (1080p)
-https://stream.alabbassia.com/live/alabbassia/index.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="Live 49999-Iraq",Alghadeer TV (1080p)
-https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="Live 49999-Iraq",Al Rasheed TV (1080p) [Not 24/7]
-https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="Live 49999-Iraq",I News (1080p)
-https://live.i-news.tv/hls/stream.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="Live 49999-Iraq",Alawla TV (1080p)
-https://live.alawla.tv/hls/stream.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya (1080p)
-https://indexforce.com/tvhighres/mystream/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="Live 49999-Iraq",Al Sharqiya News (1080p)
-https://indexforce.com/newshighres/mystream/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Live 49999-Iraq",Al Iraqia Sport (720p)
-https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="Live 49999-Iraq",Al Iraqia News (720p)
-https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="Live 49999-Iraq",Al Iraqia (1080p)
-https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Dijlah TV
-https://ghaasiflu.online/Dijlah/tracks-v1a1/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Dijlah TV (1080p)
-https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya News
-https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/chunklist_w449457930.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL-ANBAR SD
-http://149.62.183.138:9981/play/a0bp
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| IRAQ NOW SD
-http://149.62.183.138:9981/play/a0b8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SHARQIYA HD
-http://149.62.183.138:9981/play/a08i
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| TURKMENELI HD
-http://149.62.183.134:9981/play/a046
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL ETEJAH TV HD
-http://149.62.183.134:9981/play/a040
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| UTV IRAQ HD
-http://149.62.183.134:9981/play/a03o
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| BAGHDAD TV HD
-http://149.62.183.134:9981/play/a03h
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SUMARIA HD
-http://149.62.183.134:9981/play/a03e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RASHEED TV HD
-http://149.62.183.134:9981/play/a03d
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL AHAD HD
 http://149.62.183.134:9981/play/a01h
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RABIAA TV SD
-http://149.62.183.134:9981/play/a01f
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SHARQIYA NEWS HD
-http://149.62.183.134:9981/play/a01c
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL NOJABA TV SD
-http://149.62.183.134:9981/play/a01b
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL ETEJAH TV HD
+http://149.62.183.134:9981/play/a040
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL GHADEER SD
 http://149.62.183.134:9981/play/a01a
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL NOJABA TV SD
+http://149.62.183.134:9981/play/a01b
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RABIAA TV SD
+http://149.62.183.134:9981/play/a01f
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RASHEED TV HD
+http://149.62.183.134:9981/play/a03d
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SHARQIYA HD
+http://149.62.183.138:9981/play/a08i
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SHARQIYA NEWS HD
+http://149.62.183.134:9981/play/a01c
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SUMARIA HD
+http://149.62.183.134:9981/play/a03e
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL-ANBAR SD
+http://149.62.183.138:9981/play/a0bp
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| BAGHDAD TV HD
+http://149.62.183.134:9981/play/a03h
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| IRAQ NOW SD
+http://149.62.183.138:9981/play/a0b8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| TURKMENELI HD
+http://149.62.183.134:9981/play/a046
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| UTV IRAQ HD
+http://149.62.183.134:9981/play/a03o
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL AHAD HD
+http://149.100.11.252:8000/play/a04i/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Ghadeer
+http://149.100.11.252:8000/play/a04b/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL IRAQ Drama
+http://149.100.11.252:8000/play/a01m/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="Live 49999-Iraq",Al Iraqia (1080p)
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="Live 49999-Iraq",Al Iraqia News (720p)
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Live 49999-Iraq",Al Iraqia Sport (720p)
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al JANOUBIA TV
+http://149.100.11.252:8000/play/a030/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Rabiaa TV
+http://149.100.11.252:8000/play/a04g/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="Live 49999-Iraq",Al Rasheed TV (1080p) [Not 24/7]
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL RASHEED TV HD
+http://149.100.11.252:8000/play/a05a/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya (1080p)
+https://indexforce.com/tvhighres/mystream/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL SHARQIYA HD
+http://149.100.11.252:8000/play/a057/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL Sharqiya Min Kabla (1080p)
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya News
+https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/chunklist_w449457930.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="Live 49999-Iraq",Al Sharqiya News (1080p)
+https://indexforce.com/newshighres/mystream/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL SHARQIYA NEWS HD
+http://149.100.11.252:8000/play/a04d/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",AL SUMARIA HD
+http://149.100.11.252:8000/play/a05b/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Alabbassia TV (1080p)
+https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="Live 49999-Iraq",Alawla TV (1080p)
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="Live 49999-Iraq",Alghadeer TV (1080p)
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",ALNOJABA TV
+http://149.100.11.252:8000/play/a04c/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",ALSALAM
+http://149.100.11.252:8000/play/a041/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="Live 49999-Iraq",Anwar TV2 (720p)
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
 #EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="Live 49999-Iraq",Channel8 (720p)
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Dijlah TV
+https://ghaasiflu.online/Dijlah/tracks-v1a1/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Dijlah TV (1080p)
+https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="Live 49999-Iraq",I News (1080p)
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",INEWS TV HD
+http://149.100.11.252:8000/play/a03p/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",IRAQ 24 HD
+http://149.100.11.252:8000/play/a05c/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="Live 49999-Iraq",Iraq Future (480p)
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Live 49999-Iraq",NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/7uQoIXi.png" group-title="Live 49999-Iraq",Samarra TV (720p)
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Sawt Alitra
+http://149.100.11.252:8000/play/a02n/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Shams TV (1080p)
+https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1  tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="Live 49999-Iraq",Shams TV (Iraq) (1080p)
 https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",UTV (1080p)
+https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="Live 49999-Iraq",UTV (Iraq) (1080p)
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",القمر
+https://streamer3.premio.link/alqamar/playlist.m3u8
 
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",BBC NEWS ARABIA
-https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_sd_abr_v2.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",alquran live
-https://uae.online/stream/hls/ch1.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/Wd3Xvd1.png" group-title="Live 79999-Arabic",Sharjah 2 (1080p)
-https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Shabab FM (720p) [Not 24/7]
-https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",AL Najah News (720p)
-https://streaming.najah.edu:8443/hls/AlNajah.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Qatar TV
-https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8
-#EXTINF:-1  tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="Live 79999-Arabic",Qatar TV The Holy Quran (1080p)
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Live 79999-Arabic",Iqraa Arabic (1080p) [Not 24/7]
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Live 79999-Arabic",Iqraa Quran (1080p)
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Live 79999-Arabic",Iqraa Africa & Europe (1080p)
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine LIVE
-https://pbc.furrera.ps/palestinelivehd/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine Today (1080p) [Geo-blocked]
-https://pbc.furrera.ps/palestinelivehd/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine TV
-https://pbc.furrera.ps/palestinehd/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine Satellite Channel (1080p)
-https://pbc.furrera.ps/palestinehd/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Mussawa
-https://pbc.furrera.ps/musawahd/tracks-v2a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://i.ibb.co/r2k71w5N/download.png" group-title="Live 79999-Arabic",Makkah TV (576p)
-https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="Live 79999-Arabic",Sharjah Radio Quran (1080p)
-https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/Oz2bPOt.png" group-title="Live 79999-Arabic",Sharjah TV (1080p)
-https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="Live 79999-Arabic",Holy Quran Radio (1080p)
-https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" group-title="Live 79999-Arabic",Nidae AlIslam Radio (1080p)
-https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="Live 79999-Arabic",Alistiqama TV (576p)
-https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",DW Arabic (1080p)
-https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",MTA3 Al-Arabia (1080p)
-https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Huda TV (720p) [Not 24/7]
-https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/UVndAta.png" group-title="Live 79999-Arabic",Al-Sahat TV (720p)
-https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Amman TV (720p)
-https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Shallal TV (1080p)
-https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Live 79999-Arabic",Alfath Sonnah TV (1080p)
-https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Live 79999-Arabic",Muslim Network TV
-https://afghantv.app/hls2/muslimnetwork/index.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="Live 79999-Arabic",Bahrain Quran (720p) [Not 24/7]
-https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Sharqiya Kalba TV
-http://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",QATAR TV 2
-http://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",MEKAMELEEN
-http://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Khalij TV
-http://mn-nl.mncdn.com/khalij/khalij/chunklist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Elbeshara GTV (1080p) [Not 24/7]
-http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Elbeshara Tv
-http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/HasBahCa.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Horreya TV (720p)
-http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="Live 79999-Arabic",Alerth Alnabawi Channel (576p)
-http://82.212.74.2:8000/live/7307.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| AL-MAJD3 SD
-http://149.62.183.138:9981/play/a0bq
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| AJMAN HD
+http://149.62.183.134:9981/play/a02f
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| AL-ARABIYA ALHADATH SD
+http://149.62.183.138:9981/play/a07s
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| LTV SD
+http://149.62.183.134:9981/play/a02v
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|BH| LUALUA TV SD
+http://149.62.183.134:9981/play/a049
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|CN| CGTN SD
+http://149.62.183.138:9981/play/a0aq
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|CN| CGTN-ARABIC SD
+http://149.62.183.138:9981/play/a0ax
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DE| WEDO TV HD
+http://149.62.183.134:9981/play/a034
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| A3 HD
+http://149.62.183.138:9981/play/a07k
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| AL24 NEWS HD
+http://149.62.183.134:9981/play/a01s
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ALGERIAN 4KIDS HD
+http://149.62.183.134:9981/play/a01x
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| BAHIA TV HD
+http://149.62.183.134:9981/play/a01n
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| CANAL ALGERIE HD
+http://149.62.183.138:9981/play/a07c
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| CHAINE 1 SD
+http://149.62.183.138:9981/play/a07j
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ECHOROUK NEWS HD
+http://149.62.183.134:9981/play/a01k
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ECHOROUK TV HD
+http://149.62.183.134:9981/play/a01l
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL BILAD TV HD
+http://149.62.183.134:9981/play/a01t
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL HAYAT TV ALGERIE HD
+http://149.62.183.134:9981/play/a01p
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL HEDDAF TV HD
+http://149.62.183.134:9981/play/a01q
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL WATANIA TV HD
+http://149.62.183.134:9981/play/a01o
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ELDJAZAIR N1 HD
+http://149.62.183.134:9981/play/a01r
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ENNAHAR TV ALGERIE HD
+http://149.62.183.134:9981/play/a01v
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ONE TV HD
+http://149.62.183.134:9981/play/a01m
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| PROGRAMME NATIONALE HD
+http://149.62.183.138:9981/play/a07b
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| SAMIRA TV HD
+http://149.62.183.134:9981/play/a01u
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV 4 SD
+http://149.62.183.138:9981/play/a07d
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV 5 SD
+http://149.62.183.138:9981/play/a07e
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV6 HD
+http://149.62.183.138:9981/play/a07f
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV7 ELMAARIFA SD
+http://149.62.183.138:9981/play/a07g
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ZAHRA TV HD
+http://149.62.183.134:9981/play/a01w
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| A KONOZ ALHAYAT SD
+http://149.62.183.138:9981/play/a0b9
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AGHAPY TV SD
+http://149.62.183.134:9981/play/a004
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL BASIRA SD
+http://149.62.183.134:9981/play/a00e
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL FATH AL3AMH SD
+http://149.62.183.138:9981/play/a09n
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL FATH SONNAH TV SD
+http://149.62.183.138:9981/play/a09i
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL GHAD HD
+http://149.62.183.138:9981/play/a09m
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL KAHERA WAL NAS +2 SD
+http://149.62.183.138:9981/play/a0ap
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL KAHERA WAL NAS SD
+http://149.62.183.138:9981/play/a07y
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL MASRYIA HD
+http://149.62.183.138:9981/play/a0bg
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL NADA TV SD
 http://149.62.183.138:9981/play/a0bo
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL NAS SD
 http://149.62.183.138:9981/play/a0bn
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| PANORAMA FOOD SD
-http://149.62.183.138:9981/play/a0bm
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NILE TV SD
-http://149.62.183.138:9981/play/a0bh
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL MASRYIA HD
-http://149.62.183.138:9981/play/a0bg
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| AL JOUMHOURIYA SD
-http://149.62.183.138:9981/play/a0bf
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL SHAMS SD
-http://149.62.183.138:9981/play/a0bd
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| ALSOURIYA TV SD
-http://149.62.183.138:9981/play/a0bb
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| A KONOZ ALHAYAT SD
-http://149.62.183.138:9981/play/a0b9
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA 2 HD
-http://149.62.183.138:9981/play/a0b5
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| AL ARABY 2 HD
-http://149.62.183.138:9981/play/a0b4
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|CN| CGTN-ARABIC SD
-http://149.62.183.138:9981/play/a0ax
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| ADEN TV SD
-http://149.62.183.138:9981/play/a0aw
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|MA| 2M MAROC SD
-http://149.62.183.138:9981/play/a0av
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| HADRAMAUT TV SD
-http://149.62.183.138:9981/play/a0au
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALRASMIA SD
-http://149.62.183.138:9981/play/a0as
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|CN| CGTN SD
-http://149.62.183.138:9981/play/a0aq
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL KAHERA WAL NAS +2 SD
-http://149.62.183.138:9981/play/a0ap
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SKY NEWS ARABIA HD
-http://149.62.183.138:9981/play/a0an
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SKY NEWS ARABIA SD
-http://149.62.183.138:9981/play/a0am
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|RU| RT ENGLISH SD
-http://149.62.183.138:9981/play/a0ah
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|RU| RT ARABIC HD
-http://149.62.183.138:9981/play/a0ad
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|OM| ALISTIQAMA TV SD
-http://149.62.183.138:9981/play/a0ac
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| HADRAMOUT TV SD
-http://149.62.183.138:9981/play/a0a9
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|KW| OYOUN ALWATAN SD
-http://149.62.183.138:9981/play/a0a8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA TV 01 SD
-http://149.62.183.138:9981/play/a0a3
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| AL THANIA SD
-http://149.62.183.138:9981/play/a0a2
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| ALSOURIYA TV HD
-http://149.62.183.138:9981/play/a0a0
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| ALARABY2 SD
-http://149.62.183.138:9981/play/a09z
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA NEWS HD
-http://149.62.183.138:9981/play/a09y
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALHADATH HD
-http://149.62.183.138:9981/play/a09x
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL OULA HD
+http://149.62.183.138:9981/play/a080
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL OULA SD
+http://149.62.183.138:9981/play/a07z
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL QAHERA NEWS HD
+http://149.62.183.138:9981/play/a07p
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL QAHERA NEWS SD
+http://149.62.183.138:9981/play/a07m
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL RAHMA SD
+http://149.62.183.134:9981/play/a00y
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL SABAH SD
 http://149.62.183.138:9981/play/a09w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL FATH AL3AMH SD
-http://149.62.183.138:9981/play/a09n
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL GHAD HD
-http://149.62.183.138:9981/play/a09m
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| ALSAEEDAH SD
-http://149.62.183.138:9981/play/a09j
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL FATH SONNAH TV SD
-http://149.62.183.138:9981/play/a09i
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MISR AL ZERA3EYA SD
-http://149.62.183.138:9981/play/a09f
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL SHAMS SD
+http://149.62.183.138:9981/play/a0bd
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALFATH TV SD
 http://149.62.183.138:9981/play/a09e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| TV5 SD
-http://149.62.183.138:9981/play/a09d
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MISR QURAN KAREEM SD
-http://149.62.183.138:9981/play/a09a
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ON E SD
-http://149.62.183.138:9981/play/a098
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ON E HD
-http://149.62.183.138:9981/play/a097
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NILE NEWS HD
-http://149.62.183.138:9981/play/a092
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL-GANOB SD
 http://149.62.183.138:9981/play/a08w
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALHADATH ALYOUM SD
+http://149.62.183.138:9981/play/a08r
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALMASRAWYA TV SD
+http://149.62.183.134:9981/play/a014
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALSAY3DA SD
+http://149.62.183.134:9981/play/a00o
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| CBC HD
+http://149.62.183.138:9981/play/a08b
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| CBC SOFRA SD
+http://149.62.183.138:9981/play/a08c
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EGYPTIAN TV HD
+http://149.62.183.138:9981/play/a08m
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EL MAHROUSA TV SD
+http://149.62.183.134:9981/play/a012
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ELMEHWAR SD
+http://149.62.183.138:9981/play/a08q
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ELMOLED SD
+http://149.62.183.134:9981/play/a016
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EXTRA NEWS SD
+http://149.62.183.138:9981/play/a08e
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MDEEH SD
+http://149.62.183.138:9981/play/a07t
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MISR AL ZERA3EYA SD
+http://149.62.183.138:9981/play/a09f
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MISR QURAN KAREEM SD
+http://149.62.183.138:9981/play/a09a
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MODERN MTI SD
+http://149.62.183.138:9981/play/a08l
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NAWADER TV SD
+http://149.62.183.134:9981/play/a013
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NILE NEWS HD
+http://149.62.183.138:9981/play/a092
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NILE TV SD
+http://149.62.183.138:9981/play/a0bh
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ON E HD
+http://149.62.183.138:9981/play/a097
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ON E SD
+http://149.62.183.138:9981/play/a098
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| PANORAMA FOOD SD
+http://149.62.183.138:9981/play/a0bm
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SADA EL BALAD 2 SD
 http://149.62.183.138:9981/play/a08u
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SADA EL BALAD SD
 http://149.62.183.138:9981/play/a08t
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SADA ELBALAD 3 SD
 http://149.62.183.138:9981/play/a08s
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALHADATH ALYOUM SD
-http://149.62.183.138:9981/play/a08r
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ELMEHWAR SD
-http://149.62.183.138:9981/play/a08q
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EGYPTIAN TV HD
-http://149.62.183.138:9981/play/a08m
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MODERN MTI SD
-http://149.62.183.138:9981/play/a08l
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|PS| PALESTINE SD
-http://149.62.183.138:9981/play/a08k
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EXTRA NEWS SD
-http://149.62.183.138:9981/play/a08e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| CBC SOFRA SD
-http://149.62.183.138:9981/play/a08c
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| CBC HD
-http://149.62.183.138:9981/play/a08b
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALWATANIYA SD
-http://149.62.183.138:9981/play/a086
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|GB| BBC NEWS TV SD
-http://149.62.183.138:9981/play/a085
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| SABA HD
-http://149.62.183.138:9981/play/a083
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL OULA HD
-http://149.62.183.138:9981/play/a080
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL OULA SD
-http://149.62.183.138:9981/play/a07z
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL KAHERA WAL NAS SD
-http://149.62.183.138:9981/play/a07y
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| AL AHLY SD
-http://149.62.183.138:9981/play/a07w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN TODAY SD
-http://149.62.183.138:9981/play/a07v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| MDEEH SD
-http://149.62.183.138:9981/play/a07t
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| AL-ARABIYA ALHADATH SD
-http://149.62.183.138:9981/play/a07s
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| AL AHLY HD
-http://149.62.183.138:9981/play/a07q
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL QAHERA NEWS HD
-http://149.62.183.138:9981/play/a07p
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN SD
-http://149.62.183.138:9981/play/a07o
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SD| SUDAN TV SD
-http://149.62.183.138:9981/play/a07n
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL QAHERA NEWS SD
-http://149.62.183.138:9981/play/a07m
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| A3 HD
-http://149.62.183.138:9981/play/a07k
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| CHAINE 1 SD
-http://149.62.183.138:9981/play/a07j
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV7 ELMAARIFA SD
-http://149.62.183.138:9981/play/a07g
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV6 HD
-http://149.62.183.138:9981/play/a07f
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV 5 SD
-http://149.62.183.138:9981/play/a07e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| TV 4 SD
-http://149.62.183.138:9981/play/a07d
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| CANAL ALGERIE HD
-http://149.62.183.138:9981/play/a07c
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| PROGRAMME NATIONALE HD
-http://149.62.183.138:9981/play/a07b
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| R TUNISIE CULTURE
-http://149.62.183.138:9981/play/a079
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| R TUNISIE NATIONALE
-http://149.62.183.138:9981/play/a076
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| HANNIBAL TV SD
-http://149.62.183.138:9981/play/a074
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| AL INSEN TV SD
-http://149.62.183.138:9981/play/a073
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| CARTHAGE+ SD
-http://149.62.183.138:9981/play/a072
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| AL JANOUBIA TV SD
-http://149.62.183.138:9981/play/a071
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TELVZA TV SD
-http://149.62.183.138:9981/play/a070
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT 2 SD
-http://149.62.183.138:9981/play/a06z
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| ATTESSIA TV SD
-http://149.62.183.138:9981/play/a06y
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISNA SD
-http://149.62.183.138:9981/play/a06x
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| ELHIWAR ETTOUNSI SD
-http://149.62.183.138:9981/play/a06w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT 1 SD
-http://149.62.183.138:9981/play/a06v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|BH| LUALUA TV SD
-http://149.62.183.134:9981/play/a049
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| ALMAJD GENERAL SD
-http://149.62.183.134:9981/play/a045
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| ZAROK TV HD
-http://149.62.183.134:9981/play/a043
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKARMA PRAISE SD
-http://149.62.183.134:9981/play/a03z
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| BANGAWAZ TV SD
-http://149.62.183.134:9981/play/a03w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| RONAHI TV SD
-http://149.62.183.134:9981/play/a03u
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| CIRA TV SD
-http://149.62.183.134:9981/play/a03t
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN TODAY TV HD
-http://149.62.183.134:9981/play/a03r
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| AVA TV SD
-http://149.62.183.134:9981/play/a03n
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|GB| AYOZAT TV HD
-http://149.62.183.134:9981/play/a039
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| OUTDOOR CHANNEL HD
-http://149.62.183.134:9981/play/a035
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DE| WEDO TV HD
-http://149.62.183.134:9981/play/a034
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| CN ARABIA SD
-http://149.62.183.134:9981/play/a02x
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| LTV SD
-http://149.62.183.134:9981/play/a02v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| TRT ARABI HD
-http://149.62.183.134:9981/play/a02r
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN SHABAB HD
-http://149.62.183.134:9981/play/a02i
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA TV HD
-http://149.62.183.134:9981/play/a02h
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|AE| AJMAN HD
-http://149.62.183.134:9981/play/a02f
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| MBC 2 SD
-http://149.62.183.134:9981/play/a02b
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ALGERIAN 4KIDS HD
-http://149.62.183.134:9981/play/a01x
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ZAHRA TV HD
-http://149.62.183.134:9981/play/a01w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ENNAHAR TV ALGERIE HD
-http://149.62.183.134:9981/play/a01v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| SAMIRA TV HD
-http://149.62.183.134:9981/play/a01u
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL BILAD TV HD
-http://149.62.183.134:9981/play/a01t
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| AL24 NEWS HD
-http://149.62.183.134:9981/play/a01s
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ELDJAZAIR N1 HD
-http://149.62.183.134:9981/play/a01r
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL HEDDAF TV HD
-http://149.62.183.134:9981/play/a01q
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL HAYAT TV ALGERIE HD
-http://149.62.183.134:9981/play/a01p
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| EL WATANIA TV HD
-http://149.62.183.134:9981/play/a01o
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| BAHIA TV HD
-http://149.62.183.134:9981/play/a01n
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ONE TV HD
-http://149.62.183.134:9981/play/a01m
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ECHOROUK TV HD
-http://149.62.183.134:9981/play/a01l
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|DZ| ECHOROUK NEWS HD
-http://149.62.183.134:9981/play/a01k
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| AL AYAM HD
-http://149.62.183.134:9981/play/a01e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT2 HD
-http://149.62.183.134:9981/play/a017
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ELMOLED SD
-http://149.62.183.134:9981/play/a016
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALMASRAWYA TV SD
-http://149.62.183.134:9981/play/a014
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| NAWADER TV SD
-http://149.62.183.134:9981/play/a013
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| EL MAHROUSA TV SD
-http://149.62.183.134:9981/play/a012
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT1 HD
-http://149.62.183.134:9981/play/a011
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| TRT KURDI SD
-http://149.62.183.134:9981/play/a010
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL RAHMA SD
-http://149.62.183.134:9981/play/a00y
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QBC 4K
-http://149.62.183.134:9981/play/a00w
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QBC HD
-http://149.62.183.134:9981/play/a00v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR TV HD
-http://149.62.183.134:9981/play/a00u
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR TV QURAN HD
-http://149.62.183.134:9981/play/a00t
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR 2 HD
-http://149.62.183.134:9981/play/a00s
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| ALSAY3DA SD
-http://149.62.183.134:9981/play/a00o
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| THE GRACE TV SD
-http://149.62.183.134:9981/play/a00n
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKALEMA SD
-http://149.62.183.134:9981/play/a00l
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SKY NEWS ARABIA HD
+http://149.62.183.138:9981/play/a0an
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| SKY NEWS ARABIA SD
+http://149.62.183.138:9981/play/a0am
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| TCTT SD
 http://149.62.183.134:9981/play/a00j
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKARMA TV FAMILY SD
-http://149.62.183.134:9981/play/a00h
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALMAGD TV SD
-http://149.62.183.134:9981/play/a00g
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AL BASIRA SD
-http://149.62.183.134:9981/play/a00e
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| AGHAPY TV SD
-http://149.62.183.134:9981/play/a004
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| REEF SD
-http://149.62.183.134:9981/play/a003
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN SPORT HD
-http://149.62.183.138:9981/play/a0b7
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|EG| TV5 SD
+http://149.62.183.138:9981/play/a09d
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|GB| AYOZAT TV HD
+http://149.62.183.134:9981/play/a039
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|GB| BBC NEWS TV SD
+http://149.62.183.138:9981/play/a085
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| AL AYAM HD
+http://149.62.183.134:9981/play/a01e
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| AVA TV SD
+http://149.62.183.134:9981/play/a03n
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|IQ| BANGAWAZ TV SD
+http://149.62.183.134:9981/play/a03w
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|IR| SAHAR KURDI SD
 http://149.62.183.138:9981/play/a0ar
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| ALMAMLAKA TV SD
 http://149.62.183.138:9981/play/a0ag
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN HD
-http://149.62.183.138:9981/play/a0af
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| ROYA HD
-http://149.62.183.138:9981/play/a0ae
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| AMMAN TV SD
 http://149.62.183.138:9981/play/a0aa
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN AMEN SD
 http://149.62.183.138:9981/play/a0a5
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN HD
+http://149.62.183.138:9981/play/a0af
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN SPORT HD
+http://149.62.183.138:9981/play/a0b7
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| ROYA HD
+http://149.62.183.138:9981/play/a0ae
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|KW| OYOUN ALWATAN SD
+http://149.62.183.138:9981/play/a0a8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| AL AHLY HD
+http://149.62.183.138:9981/play/a07q
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| AL AHLY SD
+http://149.62.183.138:9981/play/a07w
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALHADATH HD
+http://149.62.183.138:9981/play/a09x
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALRASMIA SD
+http://149.62.183.138:9981/play/a0as
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|LY| LIBYA ALWATANIYA SD
+http://149.62.183.138:9981/play/a086
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|MA| 2M MAROC SD
+http://149.62.183.138:9981/play/a0av
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|OM| ALISTIQAMA TV SD
+http://149.62.183.138:9981/play/a0ac
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|PS| PALESTINE SD
+http://149.62.183.138:9981/play/a08k
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| AL ARABY 2 HD
+http://149.62.183.138:9981/play/a0b4
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| ALARABY2 SD
+http://149.62.183.138:9981/play/a09z
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR 2 HD
+http://149.62.183.134:9981/play/a00s
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR TV HD
+http://149.62.183.134:9981/play/a00u
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QATAR TV QURAN HD
+http://149.62.183.134:9981/play/a00t
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QBC 4K
+http://149.62.183.134:9981/play/a00w
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|QA| QBC HD
+http://149.62.183.134:9981/play/a00v
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|RU| RT ARABIC HD
+http://149.62.183.138:9981/play/a0ad
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|RU| RT ENGLISH SD
+http://149.62.183.138:9981/play/a0ah
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| ALMAJD GENERAL SD
+http://149.62.183.134:9981/play/a045
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| AL-MAJD3 SD
+http://149.62.183.138:9981/play/a0bq
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SA| MBC 2 SD
+http://149.62.183.134:9981/play/a02b
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SD| SUDAN TV SD
+http://149.62.183.138:9981/play/a07n
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| AL THANIA SD
+http://149.62.183.138:9981/play/a0a2
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| ALSOURIYA TV HD
+http://149.62.183.138:9981/play/a0a0
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| ALSOURIYA TV SD
+http://149.62.183.138:9981/play/a0bb
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| CIRA TV SD
+http://149.62.183.134:9981/play/a03t
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| RONAHI TV SD
+http://149.62.183.134:9981/play/a03u
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA 2 HD
+http://149.62.183.138:9981/play/a0b5
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA NEWS HD
+http://149.62.183.138:9981/play/a09y
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA TV 01 SD
+http://149.62.183.138:9981/play/a0a3
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|SY| SYRIA TV HD
+http://149.62.183.134:9981/play/a02h
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| AL INSEN TV SD
+http://149.62.183.138:9981/play/a073
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| AL JANOUBIA TV SD
+http://149.62.183.138:9981/play/a071
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| ATTESSIA TV SD
+http://149.62.183.138:9981/play/a06y
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| CARTHAGE+ SD
+http://149.62.183.138:9981/play/a072
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| ELHIWAR ETTOUNSI SD
+http://149.62.183.138:9981/play/a06w
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| HANNIBAL TV SD
+http://149.62.183.138:9981/play/a074
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| R TUNISIE CULTURE
+http://149.62.183.138:9981/play/a079
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| R TUNISIE NATIONALE
+http://149.62.183.138:9981/play/a076
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TELVZA TV SD
+http://149.62.183.138:9981/play/a070
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT 1 SD
+http://149.62.183.138:9981/play/a06v
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT 2 SD
+http://149.62.183.138:9981/play/a06z
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT1 HD
+http://149.62.183.134:9981/play/a011
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISIA NAT2 HD
+http://149.62.183.134:9981/play/a017
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TN| TUNISNA SD
+http://149.62.183.138:9981/play/a06x
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| TRT ARABI HD
+http://149.62.183.134:9981/play/a02r
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| TRT KURDI SD
+http://149.62.183.134:9981/play/a010
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|TR| ZAROK TV HD
+http://149.62.183.134:9981/play/a043
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKALEMA SD
+http://149.62.183.134:9981/play/a00l
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKARMA PRAISE SD
+http://149.62.183.134:9981/play/a03z
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALKARMA TV FAMILY SD
+http://149.62.183.134:9981/play/a00h
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| ALMAGD TV SD
+http://149.62.183.134:9981/play/a00g
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| CN ARABIA SD
+http://149.62.183.134:9981/play/a02x
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| OUTDOOR CHANNEL HD
+http://149.62.183.134:9981/play/a035
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|US| THE GRACE TV SD
+http://149.62.183.134:9981/play/a00n
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| ADEN TV SD
+http://149.62.183.138:9981/play/a0aw
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| AL JOUMHOURIYA SD
+http://149.62.183.138:9981/play/a0bf
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| ALSAEEDAH SD
+http://149.62.183.138:9981/play/a09j
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| HADRAMAUT TV SD
+http://149.62.183.138:9981/play/a0au
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| HADRAMOUT TV SD
+http://149.62.183.138:9981/play/a0a9
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| REEF SD
+http://149.62.183.134:9981/play/a003
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| SABA HD
+http://149.62.183.138:9981/play/a083
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN SD
+http://149.62.183.138:9981/play/a07o
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN SHABAB HD
+http://149.62.183.134:9981/play/a02i
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN TODAY SD
+http://149.62.183.138:9981/play/a07v
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",|YE| YEMEN TODAY TV HD
+http://149.62.183.134:9981/play/a03r
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",2M TV
+http://149.100.11.252:8000/play/a064/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",A3 HD
+http://149.100.11.252:8000/play/a03f/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Abu Dhabi TV HD
+http://149.100.11.252:8000/play/a00m/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AD Nat Geo HD
+http://149.100.11.252:8000/play/a00s/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Aden Almustakilla
+http://149.100.11.252:8000/play/a060/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AJMAN HD
+http://149.100.11.252:8000/play/a03h/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Aoula Inter
+http://149.100.11.252:8000/play/a06a/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Aoula Inter HD
+http://149.100.11.252:8000/play/a063/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Arabiya
+http://149.100.11.252:8000/play/a025/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AL ASRAR TV
+http://149.100.11.252:8000/play/a01e/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AL AYAM HD
+http://149.100.11.252:8000/play/a04f/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Basira
+http://149.100.11.252:8000/play/a01i/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Emarat TV HD
+http://149.100.11.252:8000/play/a00n/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Hadath
+http://149.100.11.252:8000/play/a024/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Hayat
+http://149.100.11.252:8000/play/a05m/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Horreya TV (720p)
+http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Insen TV
+http://149.100.11.252:8000/play/a032/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Khalij TV
+http://mn-nl.mncdn.com/khalij/khalij/chunklist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Maghribia
+http://149.100.11.252:8000/play/a067/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Al Mughtarib
+http://149.100.11.252:8000/play/a01j/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",AL Najah News (720p)
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AL RAHMA
+http://149.100.11.252:8000/play/a03w/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Al Shallal TV (1080p)
+https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AL24 News
+http://149.100.11.252:8000/play/a04r/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="Live 79999-Arabic",Alerth Alnabawi Channel (576p)
+http://82.212.74.2:8000/live/7307.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Live 79999-Arabic",Alfath Sonnah TV (1080p)
+https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="Live 79999-Arabic",Alistiqama TV (576p)
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Almagd TV
+http://149.100.11.252:8000/play/a01o/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Almahriah HD
+http://149.100.11.252:8000/play/a02k/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",AL-MUSTAKILA
+http://149.100.11.252:8000/play/a05x/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",alquran live
+https://uae.online/stream/hls/ch1.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/UVndAta.png" group-title="Live 79999-Arabic",Al-Sahat TV (720p)
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Alsay3da
+http://149.100.11.252:8000/play/a01y/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",ALWAQIE TV HD
+http://149.100.11.252:8000/play/a019/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Amman TV (720p)
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Arryadia
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Assadissa
+http://149.100.11.252:8000/play/a068/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Athaqafia
+http://149.100.11.252:8000/play/a066/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Attessia TV
+http://149.100.11.252:8000/play/a02w/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="Live 79999-Arabic",Bahrain Quran (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",BBC NEWS ARABIA
+https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_sd_abr_v2.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Canal Algerie HD
+http://149.100.11.252:8000/play/a038/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",CN ARABIA
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",DW Arabic (1080p)
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Echorouk NEWS
+http://149.100.11.252:8000/play/a04j/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Echorouk TV
+http://149.100.11.252:8000/play/a04k/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",El Barlamaniya
+http://149.100.11.252:8000/play/a03e/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",EL BILAD
+http://149.100.11.252:8000/play/a04s/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",El Djazair N1
+http://149.100.11.252:8000/play/a04q/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",EL HAYAT TV ALGERIE
+http://149.100.11.252:8000/play/a04n/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",EL HEDDAF TV
+http://149.100.11.252:8000/play/a04o/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",EL MAHROUSA TV
+http://149.100.11.252:8000/play/a040/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Elbeshara GTV (1080p) [Not 24/7]
+http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Elbeshara Tv
+http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/HasBahCa.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Elhiwar Ettounsi
+http://149.100.11.252:8000/play/a02u/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",ELMOLED
+http://149.100.11.252:8000/play/a046/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Elwatania Algerie
+http://149.100.11.252:8000/play/a04m/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Ennahar TV
+http://149.100.11.252:8000/play/a04v/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Falestinona-TV
+https://ffs3.gulfsat.com/Falestinona-TV/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",HANNIBAL TV
+http://149.100.11.252:8000/play/a033/index.m3u8
+#EXTINF:-1  tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="Live 79999-Arabic",Holy Quran Radio (1080p)
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Huda TV (720p) [Not 24/7]
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Live 79999-Arabic",Iqraa Africa & Europe (1080p)
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Live 79999-Arabic",Iqraa Arabic (1080p) [Not 24/7]
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Live 79999-Arabic",Iqraa Quran (1080p)
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Jawhara FM-TV
+http://149.100.11.252:8000/play/a034/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Karameesh TV
+http://149.100.11.252:8000/play/a05v/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Laayoune TV
+http://149.100.11.252:8000/play/a06b/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Libya Al Ahrar HD
+http://149.100.11.252:8000/play/a01k/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",M24 MAROC
+http://149.100.11.252:8000/play/a05z/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",mahaba tv
+http://149.100.11.252:8000/play/a01q/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Majd Kids TV HD
+http://149.100.11.252:8000/play/a00o/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.ibb.co/r2k71w5N/download.png" group-title="Live 79999-Arabic",Makkah TV (576p)
+https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Marina Tv Kuwait
+https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Mawda TV
+http://149.100.11.252:8000/play/a01w/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",MBC 2
+http://149.100.11.252:8000/play/a02a/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",MBC 3
+http://149.100.11.252:8000/play/a028/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",MBC Drama
+http://149.100.11.252:8000/play/a02d/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",MEKAMELEEN
+http://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",MESat
+http://149.100.11.252:8000/play/a02s/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",MTA3 Al-Arabia (1080p)
+https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Live 79999-Arabic",Muslim Network TV
+https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Mussawa
+https://pbc.furrera.ps/musawahd/tracks-v2a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Nessma Ejdida
+http://149.100.11.252:8000/play/a036/index.m3u8
+#EXTINF:-1  tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" group-title="Live 79999-Arabic",Nidae AlIslam Radio (1080p)
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine LIVE
+https://pbc.furrera.ps/palestinelivehd/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine Satellite Channel (1080p)
+https://pbc.furrera.ps/palestinehd/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Palestine Today
+http://149.100.11.252:8000/play/a044/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine Today (1080p) [Geo-blocked]
+https://pbc.furrera.ps/palestinelivehd/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Palestine TV
+https://pbc.furrera.ps/palestinehd/tracks-v1a1/mono.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Qatar TV
+https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",QATAR TV 2
+http://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8
+#EXTINF:-1  tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="Live 79999-Arabic",Qatar TV The Holy Quran (1080p)
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",R Tunisie Nationale
+http://149.100.11.252:8000/play/a035/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Salam TV
+http://149.100.11.252:8000/play/a04p/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Samira TV
+http://149.100.11.252:8000/play/a04u/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Shabab FM (720p) [Not 24/7]
+https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/Wd3Xvd1.png" group-title="Live 79999-Arabic",Sharjah 2 (1080p)
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="Live 79999-Arabic",Sharjah Radio Quran (1080p)
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/Oz2bPOt.png" group-title="Live 79999-Arabic",Sharjah TV (1080p)
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQopbxvTuI_btz9EzyTQ3vL3chIT0ZlqbaV3lrFouHDBA&s=10" group-title="Live 79999-Arabic",Sharqiya Kalba TV
+http://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",SUHAIL TV
+http://149.100.11.252:8000/play/a02o/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",SYRIA TV HD
+http://149.100.11.252:8000/play/a03k/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Tamazight
+http://149.100.11.252:8000/play/a069/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Telvza TV
+http://149.100.11.252:8000/play/a02z/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",The Way
+http://149.100.11.252:8000/play/a01x/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Toyor Aljanah
+http://149.100.11.252:8000/play/a03n/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TRT Arabi
+http://149.100.11.252:8000/play/a05u/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TRT Arabi HD
+http://149.100.11.252:8000/play/a03v/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Tunisia NAT 1
+http://149.100.11.252:8000/play/a02t/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Tunisia NAT 2
+http://149.100.11.252:8000/play/a02y/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",Tunisia Nat1 HD
+http://149.100.11.252:8000/play/a03y/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TUNISNA
+http://149.100.11.252:8000/play/a02v/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TV 4
+http://149.100.11.252:8000/play/a039/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TV 5
+http://149.100.11.252:8000/play/a03a/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TV 6 HD
+http://149.100.11.252:8000/play/a03b/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TV7 ELMAARIFA
+http://149.100.11.252:8000/play/a03c/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",TV8 EDHAKIRA
+http://149.100.11.252:8000/play/a03d/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",UTV Iraq
+http://149.100.11.252:8000/play/a00w/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",YEMEN SHABAB
+http://149.100.11.252:8000/play/a05h/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",YEMEN SHABAB
+http://149.100.11.252:8000/play/a03l/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",YEMENIA
+https://ffs3.gulfsat.com/YEMENIA/video.m3u8
 
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|AE| SPORTS FIRST HD
 http://149.62.183.134:9981/play/a037
@@ -11219,6 +11459,12 @@ http://149.62.183.138:9981/play/a09q
 http://149.62.183.138:9981/play/a09s
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",|QA| ALKASS TWO HD
 http://149.62.183.138:9981/play/a09r
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",AD Sport 1 HD
+http://149.100.11.252:8000/play/a00p/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",AD Sport 2 HD
+http://149.100.11.252:8000/play/a00q/index.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGT0aSC-Lco7MnEdgbkV-uZz1XtWQHCnRJ875nHt-dw&s=10" group-title="Live 89999-Sports",YAS Sports HD
+http://149.100.11.252:8000/play/a00r/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDFNmfkEH_cDgPYuFw6D9zgDK_gR2CD1eu_NfnM2Mx1A&s=10" group-title="Live Duaas",Live Munajats S01E001 Duaas - Dua Sabasab | Arabic Sub English
 https://vz-13f48f40-3c3.b-cdn.net/82e68acc-d437-460a-a68b-8486ab1d5498/1280x720/video.m3u8
