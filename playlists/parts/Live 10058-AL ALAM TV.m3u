@@ -1,0 +1,7 @@
+﻿#EXTM3U
+#EXTINF:-1  tvg-logo="https://www.alalam.ir/sites/2/style/v2/assets/images/logo/Logo-Alalam.svg" group-title="Live 10058-AL ALAM TV",AL ALAM 1
+https://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1  tvg-logo="https://www.alalam.ir/sites/2/style/v2/assets/images/logo/Logo-Alalam.svg" group-title="Live 10058-AL ALAM TV",AL ALAM 2
+https://live2.alalam.ir/live/Alalam/index.m3u8
+#EXTINF:-1  tvg-logo="https://www.alalam.ir/sites/2/style/v2/assets/images/logo/Logo-Alalam.svg" group-title="Live 10058-AL ALAM TV",AL ALAM 3
+http://149.62.183.138:9981/play/a09o

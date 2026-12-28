@@ -34,7 +34,6 @@ Live 10032-Al Hujja.m3u
 Live 10033-Dua TV.m3u
 Live 10034-Al Wilayah.m3u
 Live 10036-AL Waai Al Shirazi Lebnan.m3u
-Live 10037-AL Waai Al Shirazi AlKout.m3u
 Live 10037-AL Waai AlKout.m3u
 Live 10038-AlAbasia AlHussainia Kuwait.m3u
 Live 10040-Al Mosawi.m3u
@@ -44,7 +43,7 @@ Live 10048-AL Asil.m3u
 Live 10053-AL Manar.m3u
 Live 10055-AL Sirat.m3u
 Live 10057-AL Kawther TV.m3u
-Live 10058-AL ALAM HD.m3u
+Live 10058-AL ALAM TV.m3u
 Live 10058-AL MAYADEEN.m3u
 Live 11001-Other Shia TVs.m3u
 Live 29999-Documentary.m3u
@@ -145,7 +144,7 @@ Series YT Shia - BIC Production ｜ مركز بيروت الدولي - وثائ�
 Series YT Shia - BIC Production ｜ مركز بيروت الدولي - وثائقي ＂ المسلمون الكنديون ＂.m3u
 Series YT Shia - chapter3 - أفلام شيعية.m3u
 Series YT Shia - Chester Harrison - أفلام شيعية.m3u
-Series YT Shia - Duasorg - Duasorg - Videos.m3u
+Series YT Shia - Duasorg - Videos.m3u
 Series YT Shia - Fadak.org - Fadak.org - Videos.m3u
 Series YT Shia - Fadak.org - أفلام شيعية.m3u
 Series YT Shia - Faisal - Movie.m3u

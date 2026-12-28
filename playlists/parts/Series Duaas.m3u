@@ -1,6 +1,4 @@
-#EXTM3U
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E01 Series - Hojr ibn Oday - Hojr ibn Oday - 1
-http://www.qul.org.au/Files/ibnOday/01.flv
+﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E02 Duaas-Rajab - دعاء مهم في شهر رجب!
 https://almaareftv.net/Social_Video/Cv-0113.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E03 Duaas-Shaaban - الأعمال العامة لشهر شعبان
@@ -89,6 +87,8 @@ https://media.arabicradio.net/original/2020/05/12/637248741958861926video.mp4
 https://media.arabicradio.net/original/2020/05/12/637248757003228726video.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E45 Duaas-Salawat - الصلوات الخاصة لأحمد بن موسى الكاظم (ع)
 https://media.arabicradio.net/original/2020/06/24/637285999059808242video.mp4
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5UXql1rNWz2C2dAMN8UjrJEKY8xMf18P02oLVs2Wzmg&s=10" group-title="Series Duaas",Series Duaas S01E76 Duaas - أعمارنا أعمالنا.. ماهر زين
+https://media.arabicradio.net/original/2020/09/15/637357777510217369video.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E46 Duaas-Saturday - دعاء يوم السبت بصوت الشيخ ميثم التمار
 https://media.arabicradio.net/original/2020/11/14/637409583321255417video.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E47 Duaas-Wednesday - الأربعاء الرضوي.. الصلوات الخاصة للإمام الرضا (ع)
@@ -149,5 +149,3 @@ https://media.arabicradio.net/original/2024/03/24/638468815900987404video.mp4
 https://media.arabicradio.net/original/2024/03/25/638469519073713510video.mp4
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xa9zT8pV8ayf6I2rDrVKTkYiPdiyqZrYMGrtB53eKw&s" group-title="Series Duaas",Series Duaas S01E75 Duaas-Ramadhan - دعاء اليوم التاسع والعشرين من شهر رمضان المبارك بصوت احمد الفتلاوي
 https://media.arabicradio.net/original/2024/03/25/638469522980514122video.mp4
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5UXql1rNWz2C2dAMN8UjrJEKY8xMf18P02oLVs2Wzmg&s=10" group-title="Series Duaas",Series Duaas S01E76 Duaas - أعمارنا أعمالنا.. ماهر زين
-https://media.arabicradio.net/original/2020/09/15/637357777510217369video.mp4
