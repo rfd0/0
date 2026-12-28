@@ -3,3 +3,5 @@
 https://nl2.livekadeh.com/hls2/saoutalaqila.m3u8
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",صوت العقيلة
 https://nl.livekadeh.com/hls2/saoutalaqila.m3u8
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/xv1cilweULY/hqdefault.jpg" group-title="Live 10022-Saut AL Aqila",Saout alaqila
+http://149.100.11.252:8000/play/a011/index.m3u8

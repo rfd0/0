@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/alshoor.m3u8
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/main_stream.m3u8?session=354197af-6887-49da-bbfb-8f41a5ef38bc
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshoor-logo.png" group-title="Live 10013-Al Shoor tv",Al Shoor tv
+https://stream.alshaaertv.com/live/main_stream.m3u8?session=aa105a28-683b-47f3-818e-82e8ade35570

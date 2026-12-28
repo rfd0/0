@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshaaer-logo.png" group-title="Live 10012-Al Shaaer tv",Al Shaaer tv
+https://stream2.alshaaertv.com/live/alshaaer.m3u8
+#EXTINF:-1  tvg-logo="https://www.alshaaertv.com/alshaaer-logo.png" group-title="Live 10012-Al Shaaer tv",Al Shaaer tv
+https://stream2.alshaaertv.com/live/alshaaer/tracks-v1a1/mono.ts.m3u8

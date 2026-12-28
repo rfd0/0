@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+https://najaf-alashraf.alshaaertv.com/live/alnajaf.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+https://najaf-alashraf.alshaaertv.com/live/alnajaf/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ32Tq8foAaad-3PY1aK-1Zg2BFvf4uB1QqE3bqmMLKQ&s=10" group-title="Live 10011-Alnajaf Alashraf tv",Alnajaf Alashraf tv
+http://149.100.11.252:8000/play/a00y/index.m3u8

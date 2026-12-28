@@ -1,4 +1,6 @@
 ﻿#EXTM3U
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",TAHA
+http://149.100.11.252:8000/play/a02p/index.m3u8
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",Zoo Moo (Australia)
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/kk/kids-tv.png" group-title="Live 39999-Kids",KidsFlix

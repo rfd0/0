@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_awhad_tv.png" group-title="Live 10044-Al-Awhad TV",Al-Awhad TV
+https://ffs.gulfsat.com/AlAwhad_TV/video.m3u8
+#EXTINF:-1  tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_awhad_tv.png" group-title="Live 10044-Al-Awhad TV",Al-Awhad TV
+http://149.100.11.252:8000/play/a01b/index.m3u8
