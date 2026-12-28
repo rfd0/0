@@ -1,7 +1,7 @@
 ﻿#EXTM3U
-#EXTINF:-1  tvg-id="" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV (1080p)
+#EXTINF:-1  tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV (1080p)
 https://alaimma.tv/live/index.m3u8
-#EXTINF:-1  tvg-id="" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV 2
+#EXTINF:-1  tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV 2
 https://hugh.cdn.rumble.cloud/live/qt9k24wa/live-hls/upfh-t0il/chunklist_i1_DVR.m3u8
-#EXTINF:-1  tvg-id="" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV 3
+#EXTINF:-1  tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Live 10016-Al-Aimma",Al-Aimma TV 3
 https://hugh.cdn.rumble.cloud/live/qt9k24wa/live-hls/upfh-t0il/chunklist_480p_i1_DVR.m3u8

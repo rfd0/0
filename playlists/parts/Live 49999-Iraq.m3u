@@ -33,10 +33,6 @@ https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 https://ghaasiflu.online/Dijlah/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Dijlah TV (1080p)
 https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="Live 49999-Iraq",Dijlah TV (1080p)
-https://ghaasiflu.online/Dijlah/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya (1080p)
-https://5d94523502c2d.streamlock.net/home/mystream/chunklist_w1408191520.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",Al Sharqiya News
 https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/chunklist_w449457930.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL-ANBAR SD
@@ -57,8 +53,6 @@ http://149.62.183.134:9981/play/a03h
 http://149.62.183.134:9981/play/a03e
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RASHEED TV HD
 http://149.62.183.134:9981/play/a03d
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL SHARQIYA HD
-http://149.62.183.134:9981/play/a03c
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL AHAD HD
 http://149.62.183.134:9981/play/a01h
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL RABIAA TV SD
@@ -69,17 +63,16 @@ http://149.62.183.134:9981/play/a01c
 http://149.62.183.134:9981/play/a01b
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 49999-Iraq",|IQ| AL GHADEER SD
 http://149.62.183.134:9981/play/a01a
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN SPORT HD
-http://149.62.183.138:9981/play/a0b7
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|IR| SAHAR KURDI SD
-http://149.62.183.138:9981/play/a0ar
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| ALMAMLAKA TV SD
-http://149.62.183.138:9981/play/a0ag
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN HD
-http://149.62.183.138:9981/play/a0af
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| ROYA HD
-http://149.62.183.138:9981/play/a0ae
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| AMMAN TV SD
-http://149.62.183.138:9981/play/a0aa
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 79999-Arabic",|JO| JORDAN AMEN SD
-http://149.62.183.138:9981/play/a0a5
+#EXTINF:-1  tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="Live 49999-Iraq",Anwar TV2 (720p)
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="Live 49999-Iraq",Channel8 (720p)
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1  tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Live 49999-Iraq",NRT Sport
+https://andam.uk/ytlive/nrtsport/index.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/7uQoIXi.png" group-title="Live 49999-Iraq",Samarra TV (720p)
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="Live 49999-Iraq",Shams TV (Iraq) (1080p)
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1  tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="Live 49999-Iraq",UTV (Iraq) (1080p)
+https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+
