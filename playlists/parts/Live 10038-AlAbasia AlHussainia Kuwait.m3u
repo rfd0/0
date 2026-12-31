@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
 https://alabbassia.com/live/alabbassiasecond/index.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
+https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait
+https://stream.alabbassia.com/live/alabbassia/main_stream.m3u8
 #EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait 1
 https://alabbassia.com/live/alabbassiasecond/main_stream.m3u8
 #EXTINF:-1  tvg-logo="https://abbasiya-kw.com/storage/89/655081496fa59_56816679.png" group-title="Live 10038-AlAbasia AlHussainia Kuwait",AlHussainia AlAbasia Kuwait 2

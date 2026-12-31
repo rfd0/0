@@ -1,15 +1,15 @@
 ﻿#EXTM3U
-#EXTINF:-1  tvg-logo="" group-title="Live 10002-Karbala",KARBALA TV HD
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",KARBALA TV HD
 http://149.100.11.252:8000/play/a03o/index.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",KARBALA TV 1
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",KARBALA TV 1
 https://mediaserver.karbalatv.org/karbalatv_farsi/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala farsi
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",Karbala farsi
 https://mediaserver.karbalatv.org/karbalatv_farsi/index.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Urdu
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",Karbala Urdu
 https://mediaserver.karbala-tv.org/karbalatv_urdu/video.m3u8
-#EXTINF:-1  tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="Live 10002-Karbala",Karbala Quran
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",Karbala Quran
 https://ktvlive.online/stream/hls/ch1.m3u8
-#EXTINF:-1  tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="Live 10002-Karbala",Karbala Doc
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",Karbala Doc
 https://ktvlive.online/stream/hls/ch3.m3u8
-#EXTINF:-1  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Karbala_tv.jpg/800px-Karbala_tv.jpg" group-title="Live 10002-Karbala",Karbala Events
+#EXTINF:-1  tvg-logo="https://tse1.mm.bing.net/th/id/OIP.3ULA2Kf8M5HYuG3sITr7QwHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 10002-Karbala",Karbala Events
 https://ktvlive.online/stream/hls/ch2.m3u8

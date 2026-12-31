@@ -1,113 +1,115 @@
 ﻿#EXTM3U
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 11001-Other Shia TVs",BeitolAbbas TV Channel (720p)
-https://live.beitolabbas.tv/live/beitolabbastv.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 11001-Other Shia TVs",|IR| PRESS TV HD
-http://149.62.183.138:9981/play/a09v
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNICbB4IywkLp4tEEY2HPsm16SHIMYTSQ9XnPYL33E5g&s=10" group-title="Live 11001-Other Shia TVs",|IR| I FILM ARABIC SD
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",|IR| I FILM ARABIC SD
 http://149.62.183.138:9981/play/a09k
-#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/MmWwiFGextTjnmW_3t7z7nXCdfmn3YJ9fqaUE54PUA3qIN_eyzl8tgdjPEvJkq3LPL90a21n9w=s900-c-k-c0x00ffffff-no-rj" group-title="Live 11001-Other Shia TVs",ABALFADHL
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",|IR| PRESS TV HD
+http://149.62.183.138:9981/play/a09v
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",|IR| SAHAR KURDI SD
+http://149.62.183.138:9981/play/a0ar
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",ABALFADHL
 https://northtelecom.b-cdn.net/ABALFADHL/Video.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_VielL57M0yMv7yUKaF2SGviqDZtd0KzQL0wPQaFcDg&s=10" group-title="Live 11001-Other Shia TVs",Ahlebait TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ahlebait TV
 https://stream.wpbond.com/live/ahlebait1.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtIxGj5fot6FoDNflo-RiBPibgI4F3ghqMnH4fVGdBpQ&s=10" group-title="Live 11001-Other Shia TVs",Ahlulbayt TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ahlulbayt TV
 https://5f3e23ac71915.streamlock.net:4434/live/livestream1.sdp/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe30KryT3SFrZJ5ScPcJCKEpFN2c39OuUwUBpq8LRjFA&s" group-title="Live 11001-Other Shia TVs",Al Mahdi TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Al Mahdi TV
 https://stream.al-mahdi.tv/hls/1234.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMNLwjF-cVSSCHf144ROxdtkwG-kWtPDJqop1I4c23JA&s=10" group-title="Live 11001-Other Shia TVs",Al Zahra TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Al Zahra TV
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://play.google.com/store/apps/details?id=com.amigofx.alitv" group-title="Live 11001-Other Shia TVs",Ali TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ali TV
 https://alitv.livebox.co.in/alitvhls/live.m3u8
-#EXTINF:-1  tvg-logo="https://play.google.com/store/apps/dev?id=5593658751639903218" group-title="Live 11001-Other Shia TVs",Channel Win
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",BeitolAbbas TV Channel (720p)
+https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Channel Win
 https://streamer.winfoundation.in:8081/live/winstream/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3qJB3JIVVjvFgVMQw3-BLP3zpdZvaKtFptKKeoo5TKA&s=10" group-title="Live 11001-Other Shia TVs",Fars TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Fars TV
 https://s-cloud.irib.ir/live/fars/fars.m3u8
-#EXTINF:-1  tvg-logo="https://i.ibb.co/spZRy7mg/habib.png" group-title="Live 11001-Other Shia TVs",Habib TV (720p)
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Habib TV (720p)
 https://ncdn.telewebion.ir/habib/live/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmKWgsmwQbWsWij-5DZyDgQaTt1_VDwH-NzLxvRY-EQ&s=10" group-title="Live 11001-Other Shia TVs",Hidayat TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Hidayat TV
 https://stream.wpbond.com/live/hidayat1.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeE5JNwt4Frs0bitOldShnruG0sSE2lCXUcJaA3T5Hxw&s=10" group-title="Live 11001-Other Shia TVs",Hispan TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Hispan TV
 https://live.presstv.ir/live/smil:live.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzzKe1x5u5EDBj67KUd_aaH6B3Uvlz8U-lMeDYhDWw-A&s" group-title="Live 11001-Other Shia TVs",Hyder TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Hyder TV
 https://cdn.live247stream.com/hyder/tv/hyder/stream1/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1HNevozW1Q8Mrbo775kVE37TxQ-k7_zbVeydUhvWccQ&s=10" group-title="Live 11001-Other Shia TVs",IBN TV Africa
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IBN TV Africa
 https://159.65.95.207/hls/stream.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfTPAyiK-FGYpBfw38HmYlZS9aBpRx8nHwyf-uUxGonw&s=10" group-title="Live 11001-Other Shia TVs",Ifilm 2
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ifilm 2
 https://live1.presstv.ir/live/ifilm2.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzy9VnhNcRmTU5e0oN9jHiOxyFyAOnHkJuzIWUo9I-MQ&s=10" group-title="Live 11001-Other Shia TVs",Ifilm AR
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ifilm AR
 https://live1.presstv.ir/live/ifilmar.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfTPAyiK-FGYpBfw38HmYlZS9aBpRx8nHwyf-uUxGonw&s=10" group-title="Live 11001-Other Shia TVs",iFilm English
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",iFilm English
 https://live1.presstv.ir/live/ifilmen.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfTPAyiK-FGYpBfw38HmYlZS9aBpRx8nHwyf-uUxGonw&s=10" group-title="Live 11001-Other Shia TVs",Ifilm Persian
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ifilm Persian
 https://live.presstv.ir/ifilmlive/smil:ifilmtv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWVEYJWJlfITPtpfaB49WE__zgpkzOB3dVWFS5Dv1gBg&s=10" group-title="Live 11001-Other Shia TVs",Iran International
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Iran International
 https://live.playstop.me/1816184091/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB 1
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB 1
 https://bozz.bebinhd.com/live/tv1/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB 2
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB 2
 https://bozz.bebinhd.com/live/tv02/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB 3
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB 3
 https://sdm.telewebion.com/live/tv3/tv3_dvr-480p/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB 4
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB 4
 https://s-cloud.irib.ir/live/tv4/tv4.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB 5
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB 5
 https://s-cloud.irib.ir/live/tv5/tv5.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSxnkAYXx6xscwwFRFRjgycQMr_6LmUqT4nN4r6chDsw&s=10" group-title="Live 11001-Other Shia TVs",IRIB Khabar
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Khabar
 https://bozz.bebinhd.com/live/khabar-hd/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB Nasim
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Nasim
 https://s-cloud.irib.ir/live/nasim/nasim.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB Omid
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Omid
 https://s-cloud.irib.ir/live/omid/omid.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8-xlMPi8Vtns6EKRJCVhy1-p0yqBBCRgIoBXxrBpdGw&s=10" group-title="Live 11001-Other Shia TVs",IRIB Quran
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Quran
 https://s-cloud.irib.ir/live/quran/quran.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFYjojf3ct1izfYpccjeHaxoRKX8dKVvh9i7Y7Sqo&s" group-title="Live 11001-Other Shia TVs",IRIB Shoma
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Shoma
 https://s-cloud.irib.ir/live/shoma/shoma.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live 11001-Other Shia TVs",IRIB Varzesh
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",IRIB Varzesh
 https://ss.90minlive.online/live/varzesh-irib3343/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjaBYAAf_hlTDHFiMuzN_WDBtV3w8dtEOpEppLv8h4pg&s=10" group-title="Live 11001-Other Shia TVs",Javaneh TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Javaneh TV
 https://s-cloud.irib.ir/live/javaneh/javaneh.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja Radio
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja Radio
 https://stream.vestaradio.com/KHOJARADIO
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja Radio 2
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja Radio 2
 https://stream.vestaradio.com/KHOJARADIO2
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja Radio 3
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja Radio 3
 https://stream.vestaradio.com/KHOJARADIO3
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja Radio 4 Quran
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja Radio 4 Quran
 https://stream.vestaradio.com/KHOJARADIO4quran
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja TV
 https://livecdn.live247stream.com/khoja/tv/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAcT0xyvsZlB7UPm62aGOSwsTr-7EKK24K59OVLvvaQ&s=10" group-title="Live 11001-Other Shia TVs",Khoja TV 2
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Khoja TV 2
 https://livecdn.live247stream.com/khoja/tv/khoja/stream/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFFbyaC3MHdwRHhgwQVguw9owZsRucyTVGZYK-OAJ1tQ&s" group-title="Live 11001-Other Shia TVs",Labbayk TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Labbayk TV
 https://s-cloud.irib.ir/live/labbayk/labbayk.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmF6vZRbZMHjDYangE_9QprqEE4tX2d6hJHEWqtlZHFQ&s=10" group-title="Live 11001-Other Shia TVs",Mahdi TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Mahdi TV
 https://iptv.almahditv.com/almahditv/playlist_src/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtxNw0pTqzII_EPsi07UVyTr_peYHipocj_W0RA_NiQA&s=10" group-title="Live 11001-Other Shia TVs",Mostanad TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Mostanad TV
 https://s-cloud.irib.ir/live/mostanad/mostanad.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2qwUf7Kua5Oz80Ynwm61uesFPsLHGkEtcsode2psojQ&s=10" group-title="Live 11001-Other Shia TVs",Nama TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Nama TV
 https://s-cloud.irib.ir/live/nama/nama.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-c2PDiNmT7RJlqzDZmiDtrnqb4IRM4_jSwmfjWRlmlQ&s=10" group-title="Live 11001-Other Shia TVs",Nava TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Nava TV
 https://s-cloud.irib.ir/live/nava/nava.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNmJCSdCDfxsn6g--i-zOogW34A_D22v7vSRnkxk8zdQ&s=10" group-title="Live 11001-Other Shia TVs",Ofogh TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Ofogh TV
 https://s-cloud.irib.ir/live/ofogh/ofogh.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzYLQHPikf8JrEBg0HcRtryKqRhgy61KlB7ncKduB5Ig&s=10" group-title="Live 11001-Other Shia TVs",On4 TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",On4 TV
 https://yayin.netradyom.com:1935/live/on4/playist.m3u8
-#EXTINF:-1  tvg-logo="https://pbs.twimg.com/profile_images/2104148385959706624/Od5eooPh_400x400.jpg" group-title="Live 11001-Other Shia TVs",Press TV French
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Press TV French
 https://live1.presstv.ir/live/presstvfr/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOTeff4mWCmcGitcoL4T9ZlMapy9WZO2ZI56GP3qM4ZQ&s=10" group-title="Live 11001-Other Shia TVs",Qaim TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Qaim TV
 https://cdn37.live247stream.com/qaim/tv/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png" group-title="Live 11001-Other Shia TVs",Safeer TV (1080p)
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Safeer TV (1080p)
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO__jELqE2dCDEU21JCPVQUpCZNNKSen397UY_uSFQZA&s=10" group-title="Live 11001-Other Shia TVs",Sahar Urdu
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Sahar Urdu
 https://lb-cdn.sepehrtv.ir/securelive3/saharurdusd/324p.m3u8?s=iCpGjmLkRIW_629C3QFXPA&t=1797974165
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmW9Z9bEM5xGppsOPCV1HFLoavPtq5Z-MndXfi-wVJSQ&s=10" group-title="Live 11001-Other Shia TVs",Salaam TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Salaam TV
 https://live.salaamtv.org/stream/salaamtv/medialist_147807464321988458_hls.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTQc7eEM70ZVzEpv2msIYE-ra4rsq1vnM3GsVVvRnjaw&s=10" group-title="Live 11001-Other Shia TVs",Salamat TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Salamat TV
 https://s-cloud.irib.ir/live/salamat/salamat.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpfVtUs7996YCjMYyXdL74qIHCBsPWCrrLQ2lU81qrPA&s=10" group-title="Live 11001-Other Shia TVs",Sepehr TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Sepehr TV
 https://s-cloud.irib.ir/live/sepehr/sepehr.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk7IqKA5bJxWvN2aSfTg6CqE4j0Wct6MU-ubfUxIFCCw&s=10" group-title="Live 11001-Other Shia TVs",Velayat TV
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Velayat TV
 https://nl.livekadeh.com/hls2/velayattv.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLvzdh8OLzDI_flpGKqMrLLHxEOMCf30qbv4mUl04e4w&s=10" group-title="Live 11001-Other Shia TVs",Velayat TV USA
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Velayat TV USA
 https://59af8d8ed78d5.streamlock.net/live/myStream/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://www.youtube.com/channel/UCDFEBJKS9mgvHZa4Vh24iuA" group-title="Live 11001-Other Shia TVs",Zainabia Channel
+#EXTINF:-1  tvg-logo="https://tse3.mm.bing.net/th/id/OIP.JWGidud2doqS4UK9o81SnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Live 11001-Other Shia TVs",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
