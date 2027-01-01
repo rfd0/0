@@ -1,6 +1,6 @@
 ﻿#EXTM3U
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 1
-https://ch14.tv/live/Ch141/playlist.m3u8
+https://ch14.tv/live/ch4teen1/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 1 DVR
 https://1a-1791.com/live/lvp39gn1/live-hls/u5y0-fv4q/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 AlKafil AlAbbasia
@@ -8,37 +8,41 @@ https://ch14.tv/live/abbassia/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 AlKafil AlAbbasia DVR
 https://1a-1791.com/live/lvp39gn1/live-hls/apeh-0keq/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Clips
-https://ch14.tv/live/Ch14clip/playlist.m3u8
+https://ch14.tv/live/ch4teenclip/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Clips DVR
 https://1a-1791.com/live/r8wvl35k/live-hls/h6qq-e49b/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 1
-https://ch14.tv/live/Ch14live1/playlist.m3u8
+https://ch14.tv/live/ch4teenlive1/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 1 DVR
+https://1a-1791.com/live/r8wvl35k/live-hls/h6qq-e49b/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 2
-https://ch14.tv/live/Ch14live2/playlist.m3u8
+https://ch14.tv/live/ch4teenlive2/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 2 DVR
-https://1a-1791.com/live/t5qc33px/live-hls/17wy-p9dv/chunklist_i0_DVR.m3u8
+https://1a-1791.com/live/t5qc33px/live-hls/hdf2-40ka/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 3
-https://ch14.tv/live/Ch14live3/playlist.m3u8
+https://ch14.tv/live/ch4teenlive3/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 4
-https://ch14.tv/live/Ch14live4/playlist.m3u8
+https://ch14.tv/live/ch4teenlive4/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 4 DVR
-https://1a-1791.com/live/lvp39gn1/live-hls/udgb-5ap2/chunklist_i0_DVR.m3u8
+https://1a-1791.com/live/k5e12sb4/live-hls/rb4g-wlz0/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 5
-https://ch14.tv/live/Ch14live5/playlist.m3u8
+https://ch14.tv/live/ch4teenlive5/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 5 DVR
 https://1a-1791.com/live/v13wgnv6/live-hls/ucet-tvnz/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 6
-https://ch14.tv/live/Ch14live6/playlist.m3u8
+https://ch14.tv/live/ch4teenlive6/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Live 6 DVR
+https://1a-1791.com/live/u7gf26qm/live-hls/58sn-mjy4/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Documentary (1080p)
-https://ch14.tv/live/Ch14doc/playlist.m3u8
+https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Documentary DVR
-https://1a-1791.com/live/k5e12sb4/live-hls/3bha-hw63/chunklist_i0_DVR.m3u8
+https://1a-1791.com/live/kd32s8ur/live-hls/azve-5hyl/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Kids
-https://ch14.tv/live/Ch14kids/playlist.m3u8
+https://ch14.tv/live/ch4teenkids/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Kids DVR
-https://1a-1791.com/live/v0xi25uh/live-hls/2x1x-f746/chunklist_i0_DVR.m3u8
+https://1a-1791.com/live/hd37fm8g/live-hls/5k11-o791/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Quran
-https://ch14.tv/live/Ch14quran/playlist.m3u8
+https://ch14.tv/live/ch4teenquran/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 Quran DVR
 https://1a-1791.com/live/u7gf26qm/live-hls/58sn-mjy4/chunklist_i0_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lhmWoJR7LIS3uhyvT5Nj9T2jjoFBS9YNHNnR1myW7daQ=s900-c-k-c0x00ffffff-no-rj" group-title="Live 10000-Ch4teen",Ch14 AlMinberAlHussaini Test
